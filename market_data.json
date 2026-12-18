@@ -1,24 +1,302 @@
 {
   "status": "success",
-  "updated_at_utc": "2026-12-17T22:21:11.627534+00:00",
-  "updated_at_th": "18 Dec 2026 05:21 น. (เวลาไทย)",
+  "updated_at_utc": "2026-12-18T01:36:48.461034+00:00",
+  "updated_at_th": "18 Dec 2026 08:36 น. (เวลาไทย)",
   "source": "GitHub Actions Cloud Real-Time OCC Sync",
   "stocks": {
     "SOFI": {
       "ticker": "SOFI",
-      "name": "SOFI Inc.",
-      "price": 0.0,
+      "name": "SoFi Technologies, Inc.",
+      "price": 12.61,
       "change": 0.0,
       "change_pct": 0.0,
       "iv": 45.0,
       "ivr": 50,
       "hv": 38.0,
-      "cap": "N/A",
-      "sector": "Technology",
-      "industry": "General",
+      "cap": "$16.37B",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
       "earnings_date": "",
-      "expirations": [],
-      "chains": {}
+      "expirations": [
+        "2026-12-18",
+        "2026-12-24",
+        "2026-12-31",
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22"
+      ],
+      "chains": {
+        "2026-12-24": {
+          "puts": [
+            {
+              "strike": 10.0,
+              "bid": 0.0,
+              "ask": 0.01,
+              "mid": 0.01,
+              "lastPrice": 0.01,
+              "volume": 10,
+              "openInterest": 242,
+              "iv": 75.0,
+              "delta": -0.05
+            },
+            {
+              "strike": 10.5,
+              "bid": 0.01,
+              "ask": 0.03,
+              "mid": 0.02,
+              "lastPrice": 0.02,
+              "volume": 47,
+              "openInterest": 365,
+              "iv": 77.0,
+              "delta": -0.08
+            },
+            {
+              "strike": 11.0,
+              "bid": 0.01,
+              "ask": 0.04,
+              "mid": 0.03,
+              "lastPrice": 0.04,
+              "volume": 479,
+              "openInterest": 266,
+              "iv": 63.0,
+              "delta": -0.18
+            },
+            {
+              "strike": 11.5,
+              "bid": 0.05,
+              "ask": 0.06,
+              "mid": 0.06,
+              "lastPrice": 0.06,
+              "volume": 2298,
+              "openInterest": 9338,
+              "iv": 56.0,
+              "delta": -0.28
+            },
+            {
+              "strike": 12.0,
+              "bid": 0.13,
+              "ask": 0.14,
+              "mid": 0.14,
+              "lastPrice": 0.13,
+              "volume": 3052,
+              "openInterest": 2193,
+              "iv": 53.0,
+              "delta": -0.38
+            },
+            {
+              "strike": 12.5,
+              "bid": 0.28,
+              "ask": 0.3,
+              "mid": 0.29,
+              "lastPrice": 0.3,
+              "volume": 1147,
+              "openInterest": 963,
+              "iv": 51.0,
+              "delta": -0.48
+            },
+            {
+              "strike": 13.0,
+              "bid": 0.54,
+              "ask": 0.59,
+              "mid": 0.56,
+              "lastPrice": 0.56,
+              "volume": 478,
+              "openInterest": 3544,
+              "iv": 51.0,
+              "delta": -0.58
+            },
+            {
+              "strike": 13.5,
+              "bid": 0.89,
+              "ask": 1.1,
+              "mid": 1.0,
+              "lastPrice": 0.9,
+              "volume": 144,
+              "openInterest": 617,
+              "iv": 56.0,
+              "delta": -0.68
+            },
+            {
+              "strike": 14.0,
+              "bid": 1.26,
+              "ask": 1.49,
+              "mid": 1.38,
+              "lastPrice": 1.41,
+              "volume": 39,
+              "openInterest": 920,
+              "iv": 72.0,
+              "delta": -0.78
+            },
+            {
+              "strike": 14.5,
+              "bid": 1.67,
+              "ask": 2.47,
+              "mid": 2.07,
+              "lastPrice": 1.88,
+              "volume": 71,
+              "openInterest": 1116,
+              "iv": 106.0,
+              "delta": -0.87
+            },
+            {
+              "strike": 15.0,
+              "bid": 2.33,
+              "ask": 2.73,
+              "mid": 2.53,
+              "lastPrice": 2.32,
+              "volume": 60,
+              "openInterest": 899,
+              "iv": 112.0,
+              "delta": -0.95
+            },
+            {
+              "strike": 15.5,
+              "bid": 2.0,
+              "ask": 3.6,
+              "mid": 2.8,
+              "lastPrice": 3.55,
+              "volume": 13,
+              "openInterest": 123,
+              "iv": 233.0,
+              "delta": -0.95
+            }
+          ],
+          "calls": [
+            {
+              "strike": 10.0,
+              "bid": 2.46,
+              "ask": 3.25,
+              "mid": 2.85,
+              "lastPrice": 2.58,
+              "volume": 4,
+              "openInterest": 67,
+              "iv": 175.0,
+              "delta": 0.95
+            },
+            {
+              "strike": 10.5,
+              "bid": 1.51,
+              "ask": 2.78,
+              "mid": 2.15,
+              "lastPrice": 2.23,
+              "volume": 14,
+              "openInterest": 238,
+              "iv": 85.0,
+              "delta": 0.92
+            },
+            {
+              "strike": 11.0,
+              "bid": 1.51,
+              "ask": 1.81,
+              "mid": 1.66,
+              "lastPrice": 1.75,
+              "volume": 17,
+              "openInterest": 88,
+              "iv": 73.0,
+              "delta": 0.82
+            },
+            {
+              "strike": 11.5,
+              "bid": 1.01,
+              "ask": 1.28,
+              "mid": 1.15,
+              "lastPrice": 1.0,
+              "volume": 261,
+              "openInterest": 73,
+              "iv": 50.0,
+              "delta": 0.72
+            },
+            {
+              "strike": 12.0,
+              "bid": 0.76,
+              "ask": 0.79,
+              "mid": 0.78,
+              "lastPrice": 0.76,
+              "volume": 1077,
+              "openInterest": 2384,
+              "iv": 59.0,
+              "delta": 0.62
+            },
+            {
+              "strike": 12.5,
+              "bid": 0.39,
+              "ask": 0.43,
+              "mid": 0.41,
+              "lastPrice": 0.42,
+              "volume": 3153,
+              "openInterest": 2943,
+              "iv": 51.0,
+              "delta": 0.52
+            },
+            {
+              "strike": 13.0,
+              "bid": 0.18,
+              "ask": 0.2,
+              "mid": 0.19,
+              "lastPrice": 0.19,
+              "volume": 8292,
+              "openInterest": 4449,
+              "iv": 51.0,
+              "delta": 0.42
+            },
+            {
+              "strike": 13.5,
+              "bid": 0.06,
+              "ask": 0.07,
+              "mid": 0.07,
+              "lastPrice": 0.07,
+              "volume": 9047,
+              "openInterest": 3495,
+              "iv": 48.0,
+              "delta": 0.32
+            },
+            {
+              "strike": 14.0,
+              "bid": 0.02,
+              "ask": 0.03,
+              "mid": 0.03,
+              "lastPrice": 0.03,
+              "volume": 1523,
+              "openInterest": 5385,
+              "iv": 52.0,
+              "delta": 0.22
+            },
+            {
+              "strike": 14.5,
+              "bid": 0.01,
+              "ask": 0.02,
+              "mid": 0.01,
+              "lastPrice": 0.03,
+              "volume": 334,
+              "openInterest": 2687,
+              "iv": 56.0,
+              "delta": 0.13
+            },
+            {
+              "strike": 15.0,
+              "bid": 0.0,
+              "ask": 0.02,
+              "mid": 0.01,
+              "lastPrice": 0.01,
+              "volume": 740,
+              "openInterest": 5013,
+              "iv": 63.0,
+              "delta": 0.05
+            },
+            {
+              "strike": 15.5,
+              "bid": 0.01,
+              "ask": 0.02,
+              "mid": 0.01,
+              "lastPrice": 0.02,
+              "volume": 100,
+              "openInterest": 2145,
+              "iv": 77.0,
+              "delta": 0.05
+            }
+          ]
+        }
+      }
     },
     "PLTR": {
       "ticker": "PLTR",
@@ -52,7 +330,7 @@
               "lastPrice": 0.07,
               "volume": 4,
               "openInterest": 65,
-              "iv": 77.0,
+              "iv": 83.0,
               "delta": -0.05
             },
             {
@@ -63,7 +341,7 @@
               "lastPrice": 0.09,
               "volume": 21,
               "openInterest": 0,
-              "iv": 79.0,
+              "iv": 85.0,
               "delta": -0.05
             },
             {
@@ -74,7 +352,7 @@
               "lastPrice": 0.07,
               "volume": 77,
               "openInterest": 505,
-              "iv": 77.0,
+              "iv": 83.0,
               "delta": -0.05
             },
             {
@@ -85,7 +363,7 @@
               "lastPrice": 0.07,
               "volume": 22,
               "openInterest": 11,
-              "iv": 76.0,
+              "iv": 82.0,
               "delta": -0.05
             },
             {
@@ -96,7 +374,7 @@
               "lastPrice": 0.1,
               "volume": 412,
               "openInterest": 604,
-              "iv": 70.0,
+              "iv": 75.0,
               "delta": -0.05
             },
             {
@@ -107,7 +385,7 @@
               "lastPrice": 0.11,
               "volume": 94,
               "openInterest": 0,
-              "iv": 68.0,
+              "iv": 72.0,
               "delta": -0.05
             },
             {
@@ -118,7 +396,7 @@
               "lastPrice": 0.12,
               "volume": 279,
               "openInterest": 1985,
-              "iv": 65.0,
+              "iv": 70.0,
               "delta": -0.05
             },
             {
@@ -129,7 +407,7 @@
               "lastPrice": 0.15,
               "volume": 86,
               "openInterest": 40,
-              "iv": 63.0,
+              "iv": 67.0,
               "delta": -0.09
             },
             {
@@ -140,7 +418,7 @@
               "lastPrice": 0.2,
               "volume": 1075,
               "openInterest": 604,
-              "iv": 60.0,
+              "iv": 64.0,
               "delta": -0.12
             },
             {
@@ -151,7 +429,7 @@
               "lastPrice": 0.21,
               "volume": 359,
               "openInterest": 0,
-              "iv": 58.0,
+              "iv": 62.0,
               "delta": -0.15
             },
             {
@@ -162,7 +440,7 @@
               "lastPrice": 0.32,
               "volume": 1568,
               "openInterest": 1426,
-              "iv": 56.0,
+              "iv": 60.0,
               "delta": -0.18
             },
             {
@@ -173,7 +451,7 @@
               "lastPrice": 0.42,
               "volume": 565,
               "openInterest": 0,
-              "iv": 54.0,
+              "iv": 58.0,
               "delta": -0.21
             },
             {
@@ -184,7 +462,7 @@
               "lastPrice": 0.54,
               "volume": 1016,
               "openInterest": 319,
-              "iv": 52.0,
+              "iv": 55.0,
               "delta": -0.25
             },
             {
@@ -195,7 +473,7 @@
               "lastPrice": 0.76,
               "volume": 698,
               "openInterest": 758,
-              "iv": 51.0,
+              "iv": 55.0,
               "delta": -0.28
             },
             {
@@ -206,7 +484,7 @@
               "lastPrice": 1.04,
               "volume": 4302,
               "openInterest": 180,
-              "iv": 50.0,
+              "iv": 53.0,
               "delta": -0.31
             },
             {
@@ -217,7 +495,7 @@
               "lastPrice": 1.34,
               "volume": 596,
               "openInterest": 0,
-              "iv": 49.0,
+              "iv": 52.0,
               "delta": -0.34
             },
             {
@@ -228,7 +506,7 @@
               "lastPrice": 1.84,
               "volume": 2357,
               "openInterest": 167,
-              "iv": 48.0,
+              "iv": 51.0,
               "delta": -0.37
             },
             {
@@ -239,7 +517,7 @@
               "lastPrice": 2.49,
               "volume": 1821,
               "openInterest": 0,
-              "iv": 47.0,
+              "iv": 50.0,
               "delta": -0.41
             },
             {
@@ -250,7 +528,7 @@
               "lastPrice": 3.4,
               "volume": 1405,
               "openInterest": 65,
-              "iv": 47.0,
+              "iv": 50.0,
               "delta": -0.44
             },
             {
@@ -261,7 +539,7 @@
               "lastPrice": 4.1,
               "volume": 572,
               "openInterest": 0,
-              "iv": 46.0,
+              "iv": 49.0,
               "delta": -0.47
             },
             {
@@ -272,7 +550,7 @@
               "lastPrice": 5.51,
               "volume": 374,
               "openInterest": 19,
-              "iv": 45.0,
+              "iv": 48.0,
               "delta": -0.5
             },
             {
@@ -283,7 +561,7 @@
               "lastPrice": 6.66,
               "volume": 130,
               "openInterest": 0,
-              "iv": 45.0,
+              "iv": 48.0,
               "delta": -0.53
             },
             {
@@ -294,7 +572,7 @@
               "lastPrice": 8.43,
               "volume": 73,
               "openInterest": 35,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": -0.57
             },
             {
@@ -305,7 +583,7 @@
               "lastPrice": 9.7,
               "volume": 16,
               "openInterest": 3,
-              "iv": 49.0,
+              "iv": 52.0,
               "delta": -0.6
             },
             {
@@ -316,7 +594,7 @@
               "lastPrice": 12.02,
               "volume": 35,
               "openInterest": 38,
-              "iv": 49.0,
+              "iv": 52.0,
               "delta": -0.63
             },
             {
@@ -327,7 +605,7 @@
               "lastPrice": 15.75,
               "volume": 9,
               "openInterest": 19,
-              "iv": 50.0,
+              "iv": 53.0,
               "delta": -0.7
             },
             {
@@ -338,7 +616,7 @@
               "lastPrice": 21.5,
               "volume": 2,
               "openInterest": 30,
-              "iv": 67.0,
+              "iv": 72.0,
               "delta": -0.76
             },
             {
@@ -349,7 +627,7 @@
               "lastPrice": 63.35,
               "volume": 0,
               "openInterest": 0,
-              "iv": 70.0,
+              "iv": 75.0,
               "delta": -0.82
             },
             {
@@ -360,7 +638,7 @@
               "lastPrice": 42.31,
               "volume": 0,
               "openInterest": 0,
-              "iv": 84.0,
+              "iv": 52.0,
               "delta": -0.89
             },
             {
@@ -382,7 +660,7 @@
               "lastPrice": 55.1,
               "volume": 1,
               "openInterest": 1,
-              "iv": 66.0,
+              "iv": 71.0,
               "delta": -0.95
             }
           ],
@@ -395,7 +673,7 @@
               "lastPrice": 45.5,
               "volume": 41,
               "openInterest": 130,
-              "iv": 77.0,
+              "iv": 83.0,
               "delta": 0.95
             },
             {
@@ -406,7 +684,7 @@
               "lastPrice": 40.6,
               "volume": 7,
               "openInterest": 116,
-              "iv": 60.0,
+              "iv": 64.0,
               "delta": 0.95
             },
             {
@@ -417,7 +695,7 @@
               "lastPrice": 37.3,
               "volume": 1,
               "openInterest": 0,
-              "iv": 81.0,
+              "iv": 87.0,
               "delta": 0.95
             },
             {
@@ -428,7 +706,7 @@
               "lastPrice": 34.32,
               "volume": 52,
               "openInterest": 437,
-              "iv": 73.0,
+              "iv": 78.0,
               "delta": 0.95
             },
             {
@@ -439,7 +717,7 @@
               "lastPrice": 21.95,
               "volume": 2,
               "openInterest": 11,
-              "iv": 69.0,
+              "iv": 74.0,
               "delta": 0.91
             },
             {
@@ -450,7 +728,7 @@
               "lastPrice": 30.32,
               "volume": 70,
               "openInterest": 455,
-              "iv": 63.0,
+              "iv": 67.0,
               "delta": 0.88
             },
             {
@@ -461,7 +739,7 @@
               "lastPrice": 26.63,
               "volume": 6,
               "openInterest": 0,
-              "iv": 64.0,
+              "iv": 68.0,
               "delta": 0.85
             },
             {
@@ -472,7 +750,7 @@
               "lastPrice": 25.05,
               "volume": 74,
               "openInterest": 1160,
-              "iv": 52.0,
+              "iv": 56.0,
               "delta": 0.82
             },
             {
@@ -483,7 +761,7 @@
               "lastPrice": 22.38,
               "volume": 9,
               "openInterest": 141,
-              "iv": 54.0,
+              "iv": 57.0,
               "delta": 0.79
             },
             {
@@ -494,7 +772,7 @@
               "lastPrice": 19.77,
               "volume": 152,
               "openInterest": 708,
-              "iv": 51.0,
+              "iv": 54.0,
               "delta": 0.75
             },
             {
@@ -505,7 +783,7 @@
               "lastPrice": 18.44,
               "volume": 42,
               "openInterest": 0,
-              "iv": 51.0,
+              "iv": 54.0,
               "delta": 0.72
             },
             {
@@ -516,7 +794,7 @@
               "lastPrice": 15.8,
               "volume": 288,
               "openInterest": 4794,
-              "iv": 49.0,
+              "iv": 52.0,
               "delta": 0.69
             },
             {
@@ -527,7 +805,7 @@
               "lastPrice": 13.98,
               "volume": 231,
               "openInterest": 0,
-              "iv": 54.0,
+              "iv": 52.0,
               "delta": 0.66
             },
             {
@@ -538,7 +816,7 @@
               "lastPrice": 11.55,
               "volume": 870,
               "openInterest": 1044,
-              "iv": 51.0,
+              "iv": 50.0,
               "delta": 0.63
             },
             {
@@ -549,7 +827,7 @@
               "lastPrice": 9.95,
               "volume": 481,
               "openInterest": 0,
-              "iv": 50.0,
+              "iv": 53.0,
               "delta": 0.59
             },
             {
@@ -560,7 +838,7 @@
               "lastPrice": 7.85,
               "volume": 2955,
               "openInterest": 1699,
-              "iv": 49.0,
+              "iv": 51.0,
               "delta": 0.56
             },
             {
@@ -571,7 +849,7 @@
               "lastPrice": 6.35,
               "volume": 986,
               "openInterest": 0,
-              "iv": 48.0,
+              "iv": 50.0,
               "delta": 0.53
             },
             {
@@ -582,7 +860,7 @@
               "lastPrice": 5.13,
               "volume": 2269,
               "openInterest": 2088,
-              "iv": 47.0,
+              "iv": 50.0,
               "delta": 0.5
             },
             {
@@ -593,7 +871,7 @@
               "lastPrice": 3.85,
               "volume": 1497,
               "openInterest": 557,
-              "iv": 46.0,
+              "iv": 49.0,
               "delta": 0.47
             },
             {
@@ -604,7 +882,7 @@
               "lastPrice": 2.95,
               "volume": 16753,
               "openInterest": 2307,
-              "iv": 45.0,
+              "iv": 49.0,
               "delta": 0.43
             },
             {
@@ -615,7 +893,7 @@
               "lastPrice": 2.07,
               "volume": 2552,
               "openInterest": 0,
-              "iv": 45.0,
+              "iv": 48.0,
               "delta": 0.4
             },
             {
@@ -626,7 +904,7 @@
               "lastPrice": 1.51,
               "volume": 13073,
               "openInterest": 818,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": 0.37
             },
             {
@@ -637,7 +915,7 @@
               "lastPrice": 1.11,
               "volume": 485,
               "openInterest": 73,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": 0.34
             },
             {
@@ -648,7 +926,7 @@
               "lastPrice": 0.76,
               "volume": 1300,
               "openInterest": 928,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": 0.3
             },
             {
@@ -659,7 +937,7 @@
               "lastPrice": 0.56,
               "volume": 171,
               "openInterest": 0,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": 0.27
             },
             {
@@ -670,7 +948,7 @@
               "lastPrice": 0.36,
               "volume": 354,
               "openInterest": 211,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": 0.24
             },
             {
@@ -681,7 +959,7 @@
               "lastPrice": 0.22,
               "volume": 51,
               "openInterest": 0,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": 0.21
             },
             {
@@ -692,7 +970,7 @@
               "lastPrice": 0.14,
               "volume": 271,
               "openInterest": 259,
-              "iv": 45.0,
+              "iv": 48.0,
               "delta": 0.18
             },
             {
@@ -703,7 +981,7 @@
               "lastPrice": 0.11,
               "volume": 24,
               "openInterest": 11,
-              "iv": 46.0,
+              "iv": 49.0,
               "delta": 0.14
             },
             {
@@ -714,7 +992,7 @@
               "lastPrice": 0.08,
               "volume": 229,
               "openInterest": 84,
-              "iv": 47.0,
+              "iv": 50.0,
               "delta": 0.11
             },
             {
@@ -725,7 +1003,7 @@
               "lastPrice": 0.03,
               "volume": 15,
               "openInterest": 65,
-              "iv": 48.0,
+              "iv": 50.0,
               "delta": 0.05
             },
             {
@@ -736,7 +1014,7 @@
               "lastPrice": 0.01,
               "volume": 64,
               "openInterest": 16,
-              "iv": 52.0,
+              "iv": 53.0,
               "delta": 0.05
             },
             {
@@ -747,7 +1025,7 @@
               "lastPrice": 0.04,
               "volume": 193,
               "openInterest": 46,
-              "iv": 54.0,
+              "iv": 58.0,
               "delta": 0.05
             }
           ]
@@ -786,7 +1064,7 @@
               "lastPrice": 0.03,
               "volume": 21,
               "openInterest": 387,
-              "iv": 98.0,
+              "iv": 109.0,
               "delta": -0.05
             },
             {
@@ -797,7 +1075,7 @@
               "lastPrice": 0.03,
               "volume": 523,
               "openInterest": 1382,
-              "iv": 96.0,
+              "iv": 107.0,
               "delta": -0.05
             },
             {
@@ -808,7 +1086,7 @@
               "lastPrice": 0.04,
               "volume": 35,
               "openInterest": 330,
-              "iv": 95.0,
+              "iv": 105.0,
               "delta": -0.05
             },
             {
@@ -819,7 +1097,7 @@
               "lastPrice": 0.03,
               "volume": 198,
               "openInterest": 602,
-              "iv": 88.0,
+              "iv": 99.0,
               "delta": -0.05
             },
             {
@@ -830,7 +1108,7 @@
               "lastPrice": 0.04,
               "volume": 435,
               "openInterest": 249,
-              "iv": 87.0,
+              "iv": 98.0,
               "delta": -0.05
             },
             {
@@ -841,7 +1119,7 @@
               "lastPrice": 0.11,
               "volume": 77,
               "openInterest": 235,
-              "iv": 103.0,
+              "iv": 115.0,
               "delta": -0.05
             },
             {
@@ -852,7 +1130,7 @@
               "lastPrice": 0.05,
               "volume": 1004,
               "openInterest": 4452,
-              "iv": 85.0,
+              "iv": 95.0,
               "delta": -0.05
             },
             {
@@ -863,7 +1141,7 @@
               "lastPrice": 0.05,
               "volume": 210,
               "openInterest": 305,
-              "iv": 81.0,
+              "iv": 91.0,
               "delta": -0.05
             },
             {
@@ -874,7 +1152,7 @@
               "lastPrice": 0.06,
               "volume": 1051,
               "openInterest": 1029,
-              "iv": 82.0,
+              "iv": 91.0,
               "delta": -0.05
             },
             {
@@ -885,7 +1163,7 @@
               "lastPrice": 0.07,
               "volume": 169,
               "openInterest": 243,
-              "iv": 81.0,
+              "iv": 91.0,
               "delta": -0.05
             },
             {
@@ -896,7 +1174,7 @@
               "lastPrice": 0.07,
               "volume": 130,
               "openInterest": 751,
-              "iv": 84.0,
+              "iv": 94.0,
               "delta": -0.07
             },
             {
@@ -907,7 +1185,7 @@
               "lastPrice": 0.06,
               "volume": 891,
               "openInterest": 1683,
-              "iv": 74.0,
+              "iv": 83.0,
               "delta": -0.09
             },
             {
@@ -918,7 +1196,7 @@
               "lastPrice": 0.08,
               "volume": 241,
               "openInterest": 305,
-              "iv": 71.0,
+              "iv": 80.0,
               "delta": -0.1
             },
             {
@@ -929,7 +1207,7 @@
               "lastPrice": 0.09,
               "volume": 1029,
               "openInterest": 539,
-              "iv": 71.0,
+              "iv": 80.0,
               "delta": -0.12
             },
             {
@@ -940,7 +1218,7 @@
               "lastPrice": 0.1,
               "volume": 960,
               "openInterest": 286,
-              "iv": 68.0,
+              "iv": 76.0,
               "delta": -0.14
             },
             {
@@ -951,7 +1229,7 @@
               "lastPrice": 0.1,
               "volume": 496,
               "openInterest": 343,
-              "iv": 65.0,
+              "iv": 73.0,
               "delta": -0.16
             },
             {
@@ -962,7 +1240,7 @@
               "lastPrice": 0.1,
               "volume": 7286,
               "openInterest": 3380,
-              "iv": 65.0,
+              "iv": 72.0,
               "delta": -0.18
             },
             {
@@ -973,7 +1251,7 @@
               "lastPrice": 0.14,
               "volume": 828,
               "openInterest": 791,
-              "iv": 62.0,
+              "iv": 70.0,
               "delta": -0.2
             },
             {
@@ -984,7 +1262,7 @@
               "lastPrice": 0.18,
               "volume": 608,
               "openInterest": 1038,
-              "iv": 63.0,
+              "iv": 70.0,
               "delta": -0.21
             },
             {
@@ -995,7 +1273,7 @@
               "lastPrice": 0.2,
               "volume": 1957,
               "openInterest": 1822,
-              "iv": 58.0,
+              "iv": 65.0,
               "delta": -0.23
             },
             {
@@ -1006,7 +1284,7 @@
               "lastPrice": 0.23,
               "volume": 726,
               "openInterest": 418,
-              "iv": 58.0,
+              "iv": 64.0,
               "delta": -0.25
             },
             {
@@ -1017,7 +1295,7 @@
               "lastPrice": 0.26,
               "volume": 8303,
               "openInterest": 1927,
-              "iv": 58.0,
+              "iv": 65.0,
               "delta": -0.27
             },
             {
@@ -1028,7 +1306,7 @@
               "lastPrice": 0.3,
               "volume": 1690,
               "openInterest": 321,
-              "iv": 56.0,
+              "iv": 62.0,
               "delta": -0.29
             },
             {
@@ -1039,7 +1317,7 @@
               "lastPrice": 0.38,
               "volume": 1505,
               "openInterest": 231,
-              "iv": 56.0,
+              "iv": 62.0,
               "delta": -0.3
             },
             {
@@ -1050,7 +1328,7 @@
               "lastPrice": 0.5,
               "volume": 2758,
               "openInterest": 149,
-              "iv": 52.0,
+              "iv": 59.0,
               "delta": -0.32
             },
             {
@@ -1061,7 +1339,7 @@
               "lastPrice": 0.6,
               "volume": 2189,
               "openInterest": 1224,
-              "iv": 55.0,
+              "iv": 61.0,
               "delta": -0.34
             },
             {
@@ -1072,7 +1350,7 @@
               "lastPrice": 0.71,
               "volume": 12020,
               "openInterest": 762,
-              "iv": 52.0,
+              "iv": 58.0,
               "delta": -0.36
             },
             {
@@ -1083,7 +1361,7 @@
               "lastPrice": 0.88,
               "volume": 2053,
               "openInterest": 239,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": -0.38
             },
             {
@@ -1094,7 +1372,7 @@
               "lastPrice": 1.1,
               "volume": 3347,
               "openInterest": 102,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": -0.4
             },
             {
@@ -1105,7 +1383,7 @@
               "lastPrice": 1.33,
               "volume": 4065,
               "openInterest": 239,
-              "iv": 53.0,
+              "iv": 56.0,
               "delta": -0.41
             },
             {
@@ -1116,7 +1394,7 @@
               "lastPrice": 1.6,
               "volume": 3545,
               "openInterest": 122,
-              "iv": 53.0,
+              "iv": 59.0,
               "delta": -0.43
             },
             {
@@ -1127,7 +1405,7 @@
               "lastPrice": 1.97,
               "volume": 5664,
               "openInterest": 707,
-              "iv": 51.0,
+              "iv": 56.0,
               "delta": -0.45
             },
             {
@@ -1138,7 +1416,7 @@
               "lastPrice": 2.35,
               "volume": 2262,
               "openInterest": 95,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": -0.47
             },
             {
@@ -1149,7 +1427,7 @@
               "lastPrice": 2.88,
               "volume": 7698,
               "openInterest": 70,
-              "iv": 51.0,
+              "iv": 54.0,
               "delta": -0.49
             },
             {
@@ -1160,7 +1438,7 @@
               "lastPrice": 3.2,
               "volume": 6002,
               "openInterest": 59,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": -0.5
             },
             {
@@ -1171,7 +1449,7 @@
               "lastPrice": 3.82,
               "volume": 551,
               "openInterest": 178,
-              "iv": 53.0,
+              "iv": 52.0,
               "delta": -0.52
             },
             {
@@ -1193,7 +1471,7 @@
               "lastPrice": 5.08,
               "volume": 867,
               "openInterest": 56,
-              "iv": 55.0,
+              "iv": 52.0,
               "delta": -0.56
             },
             {
@@ -1204,7 +1482,7 @@
               "lastPrice": 5.95,
               "volume": 1409,
               "openInterest": 30,
-              "iv": 55.0,
+              "iv": 51.0,
               "delta": -0.58
             },
             {
@@ -1215,7 +1493,7 @@
               "lastPrice": 6.5,
               "volume": 297,
               "openInterest": 44,
-              "iv": 56.0,
+              "iv": 50.0,
               "delta": -0.59
             },
             {
@@ -1226,7 +1504,7 @@
               "lastPrice": 7.15,
               "volume": 93,
               "openInterest": 12,
-              "iv": 60.0,
+              "iv": 67.0,
               "delta": -0.61
             },
             {
@@ -1237,7 +1515,7 @@
               "lastPrice": 8.05,
               "volume": 1145,
               "openInterest": 90,
-              "iv": 54.0,
+              "iv": 61.0,
               "delta": -0.63
             },
             {
@@ -1248,7 +1526,7 @@
               "lastPrice": 10.69,
               "volume": 70,
               "openInterest": 5,
-              "iv": 61.0,
+              "iv": 68.0,
               "delta": -0.65
             },
             {
@@ -1259,7 +1537,7 @@
               "lastPrice": 10.02,
               "volume": 58,
               "openInterest": 10,
-              "iv": 68.0,
+              "iv": 54.0,
               "delta": -0.67
             },
             {
@@ -1270,7 +1548,7 @@
               "lastPrice": 10.71,
               "volume": 237,
               "openInterest": 33,
-              "iv": 55.0,
+              "iv": 62.0,
               "delta": -0.69
             },
             {
@@ -1281,7 +1559,7 @@
               "lastPrice": 11.21,
               "volume": 118,
               "openInterest": 51,
-              "iv": 64.0,
+              "iv": 72.0,
               "delta": -0.7
             },
             {
@@ -1292,7 +1570,7 @@
               "lastPrice": 12.57,
               "volume": 75,
               "openInterest": 62,
-              "iv": 66.0,
+              "iv": 74.0,
               "delta": -0.72
             },
             {
@@ -1303,7 +1581,7 @@
               "lastPrice": 14.87,
               "volume": 88,
               "openInterest": 13,
-              "iv": 62.0,
+              "iv": 70.0,
               "delta": -0.77
             },
             {
@@ -1314,7 +1592,7 @@
               "lastPrice": 17.03,
               "volume": 8,
               "openInterest": 33,
-              "iv": 80.0,
+              "iv": 89.0,
               "delta": -0.81
             },
             {
@@ -1325,7 +1603,7 @@
               "lastPrice": 19.6,
               "volume": 5,
               "openInterest": 1,
-              "iv": 69.0,
+              "iv": 77.0,
               "delta": -0.86
             },
             {
@@ -1336,7 +1614,7 @@
               "lastPrice": 22.17,
               "volume": 24,
               "openInterest": 14,
-              "iv": 83.0,
+              "iv": 93.0,
               "delta": -0.9
             },
             {
@@ -1347,7 +1625,7 @@
               "lastPrice": 25.0,
               "volume": 8,
               "openInterest": 3,
-              "iv": 88.0,
+              "iv": 98.0,
               "delta": -0.95
             },
             {
@@ -1358,7 +1636,7 @@
               "lastPrice": 27.28,
               "volume": 10,
               "openInterest": 28,
-              "iv": 92.0,
+              "iv": 103.0,
               "delta": -0.95
             },
             {
@@ -1369,7 +1647,7 @@
               "lastPrice": 46.07,
               "volume": 7,
               "openInterest": 2,
-              "iv": 137.0,
+              "iv": 153.0,
               "delta": -0.95
             },
             {
@@ -1380,7 +1658,7 @@
               "lastPrice": 50.09,
               "volume": 2,
               "openInterest": 0,
-              "iv": 122.0,
+              "iv": 136.0,
               "delta": -0.95
             }
           ],
@@ -1393,7 +1671,7 @@
               "lastPrice": 34.37,
               "volume": 4,
               "openInterest": 23,
-              "iv": 247.0,
+              "iv": 277.0,
               "delta": 0.95
             },
             {
@@ -1404,7 +1682,7 @@
               "lastPrice": 32.84,
               "volume": 26,
               "openInterest": 86,
-              "iv": 206.0,
+              "iv": 230.0,
               "delta": 0.95
             },
             {
@@ -1415,7 +1693,7 @@
               "lastPrice": 30.29,
               "volume": 47,
               "openInterest": 47,
-              "iv": 189.0,
+              "iv": 211.0,
               "delta": 0.95
             },
             {
@@ -1426,7 +1704,7 @@
               "lastPrice": 28.31,
               "volume": 21,
               "openInterest": 98,
-              "iv": 169.0,
+              "iv": 188.0,
               "delta": 0.95
             },
             {
@@ -1437,7 +1715,7 @@
               "lastPrice": 22.98,
               "volume": 37,
               "openInterest": 163,
-              "iv": 75.0,
+              "iv": 84.0,
               "delta": 0.91
             },
             {
@@ -1448,7 +1726,7 @@
               "lastPrice": 21.26,
               "volume": 126,
               "openInterest": 115,
-              "iv": 137.0,
+              "iv": 153.0,
               "delta": 0.88
             },
             {
@@ -1459,7 +1737,7 @@
               "lastPrice": 19.97,
               "volume": 193,
               "openInterest": 173,
-              "iv": 123.0,
+              "iv": 138.0,
               "delta": 0.86
             },
             {
@@ -1470,7 +1748,7 @@
               "lastPrice": 19.12,
               "volume": 455,
               "openInterest": 553,
-              "iv": 120.0,
+              "iv": 134.0,
               "delta": 0.84
             },
             {
@@ -1481,7 +1759,7 @@
               "lastPrice": 18.15,
               "volume": 1734,
               "openInterest": 1938,
-              "iv": 122.0,
+              "iv": 137.0,
               "delta": 0.82
             },
             {
@@ -1492,7 +1770,7 @@
               "lastPrice": 16.05,
               "volume": 369,
               "openInterest": 665,
-              "iv": 71.0,
+              "iv": 80.0,
               "delta": 0.8
             },
             {
@@ -1503,7 +1781,7 @@
               "lastPrice": 15.41,
               "volume": 525,
               "openInterest": 2021,
-              "iv": 96.0,
+              "iv": 107.0,
               "delta": 0.79
             },
             {
@@ -1514,7 +1792,7 @@
               "lastPrice": 15.0,
               "volume": 617,
               "openInterest": 1745,
-              "iv": 71.0,
+              "iv": 79.0,
               "delta": 0.77
             },
             {
@@ -1525,7 +1803,7 @@
               "lastPrice": 13.9,
               "volume": 864,
               "openInterest": 1275,
-              "iv": 55.0,
+              "iv": 62.0,
               "delta": 0.75
             },
             {
@@ -1536,7 +1814,7 @@
               "lastPrice": 13.14,
               "volume": 5297,
               "openInterest": 4120,
-              "iv": 53.0,
+              "iv": 59.0,
               "delta": 0.73
             },
             {
@@ -1547,7 +1825,7 @@
               "lastPrice": 12.29,
               "volume": 1118,
               "openInterest": 2409,
-              "iv": 52.0,
+              "iv": 58.0,
               "delta": 0.71
             },
             {
@@ -1558,7 +1836,7 @@
               "lastPrice": 11.05,
               "volume": 840,
               "openInterest": 1899,
-              "iv": 57.0,
+              "iv": 64.0,
               "delta": 0.7
             },
             {
@@ -1569,7 +1847,7 @@
               "lastPrice": 10.37,
               "volume": 1420,
               "openInterest": 1784,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": 0.68
             },
             {
@@ -1580,7 +1858,7 @@
               "lastPrice": 9.45,
               "volume": 813,
               "openInterest": 1261,
-              "iv": 52.0,
+              "iv": 58.0,
               "delta": 0.66
             },
             {
@@ -1591,7 +1869,7 @@
               "lastPrice": 8.4,
               "volume": 9810,
               "openInterest": 5222,
-              "iv": 61.0,
+              "iv": 68.0,
               "delta": 0.64
             },
             {
@@ -1602,7 +1880,7 @@
               "lastPrice": 7.8,
               "volume": 1169,
               "openInterest": 564,
-              "iv": 61.0,
+              "iv": 68.0,
               "delta": 0.62
             },
             {
@@ -1613,7 +1891,7 @@
               "lastPrice": 6.77,
               "volume": 6731,
               "openInterest": 2336,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": 0.6
             },
             {
@@ -1624,7 +1902,7 @@
               "lastPrice": 6.3,
               "volume": 6051,
               "openInterest": 2003,
-              "iv": 57.0,
+              "iv": 64.0,
               "delta": 0.59
             },
             {
@@ -1635,7 +1913,7 @@
               "lastPrice": 5.58,
               "volume": 5405,
               "openInterest": 1221,
-              "iv": 56.0,
+              "iv": 62.0,
               "delta": 0.57
             },
             {
@@ -1646,7 +1924,7 @@
               "lastPrice": 4.85,
               "volume": 18379,
               "openInterest": 3919,
-              "iv": 55.0,
+              "iv": 62.0,
               "delta": 0.55
             },
             {
@@ -1657,7 +1935,7 @@
               "lastPrice": 4.24,
               "volume": 6094,
               "openInterest": 1231,
-              "iv": 48.0,
+              "iv": 54.0,
               "delta": 0.53
             },
             {
@@ -1668,7 +1946,7 @@
               "lastPrice": 3.68,
               "volume": 5900,
               "openInterest": 672,
-              "iv": 51.0,
+              "iv": 58.0,
               "delta": 0.51
             },
             {
@@ -1679,7 +1957,7 @@
               "lastPrice": 3.18,
               "volume": 10340,
               "openInterest": 1792,
-              "iv": 43.0,
+              "iv": 52.0,
               "delta": 0.5
             },
             {
@@ -1690,7 +1968,7 @@
               "lastPrice": 2.71,
               "volume": 4762,
               "openInterest": 803,
-              "iv": 44.0,
+              "iv": 52.0,
               "delta": 0.48
             },
             {
@@ -1701,7 +1979,7 @@
               "lastPrice": 2.2,
               "volume": 29602,
               "openInterest": 5989,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": 0.46
             },
             {
@@ -1712,7 +1990,7 @@
               "lastPrice": 1.93,
               "volume": 4206,
               "openInterest": 161,
-              "iv": 44.0,
+              "iv": 50.0,
               "delta": 0.44
             },
             {
@@ -1723,7 +2001,7 @@
               "lastPrice": 1.65,
               "volume": 3355,
               "openInterest": 572,
-              "iv": 51.0,
+              "iv": 53.0,
               "delta": 0.42
             },
             {
@@ -1734,7 +2012,7 @@
               "lastPrice": 1.36,
               "volume": 5142,
               "openInterest": 334,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": 0.41
             },
             {
@@ -1745,7 +2023,7 @@
               "lastPrice": 1.15,
               "volume": 3922,
               "openInterest": 553,
-              "iv": 53.0,
+              "iv": 59.0,
               "delta": 0.39
             },
             {
@@ -1756,7 +2034,7 @@
               "lastPrice": 0.97,
               "volume": 12843,
               "openInterest": 2104,
-              "iv": 51.0,
+              "iv": 57.0,
               "delta": 0.37
             },
             {
@@ -1767,7 +2045,7 @@
               "lastPrice": 0.84,
               "volume": 1923,
               "openInterest": 1165,
-              "iv": 55.0,
+              "iv": 61.0,
               "delta": 0.35
             },
             {
@@ -1778,7 +2056,7 @@
               "lastPrice": 0.64,
               "volume": 2900,
               "openInterest": 69,
-              "iv": 55.0,
+              "iv": 62.0,
               "delta": 0.33
             },
             {
@@ -1789,7 +2067,7 @@
               "lastPrice": 0.57,
               "volume": 2496,
               "openInterest": 425,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": 0.31
             },
             {
@@ -1800,7 +2078,7 @@
               "lastPrice": 0.48,
               "volume": 655,
               "openInterest": 278,
-              "iv": 55.0,
+              "iv": 61.0,
               "delta": 0.3
             },
             {
@@ -1811,7 +2089,7 @@
               "lastPrice": 0.43,
               "volume": 16275,
               "openInterest": 5478,
-              "iv": 55.0,
+              "iv": 61.0,
               "delta": 0.28
             },
             {
@@ -1822,7 +2100,7 @@
               "lastPrice": 0.29,
               "volume": 1923,
               "openInterest": 98,
-              "iv": 58.0,
+              "iv": 65.0,
               "delta": 0.23
             },
             {
@@ -1833,7 +2111,7 @@
               "lastPrice": 0.23,
               "volume": 3042,
               "openInterest": 796,
-              "iv": 60.0,
+              "iv": 68.0,
               "delta": 0.19
             },
             {
@@ -1844,7 +2122,7 @@
               "lastPrice": 0.22,
               "volume": 810,
               "openInterest": 107,
-              "iv": 66.0,
+              "iv": 74.0,
               "delta": 0.14
             },
             {
@@ -1855,7 +2133,7 @@
               "lastPrice": 0.17,
               "volume": 3577,
               "openInterest": 5751,
-              "iv": 69.0,
+              "iv": 77.0,
               "delta": 0.1
             },
             {
@@ -1866,7 +2144,7 @@
               "lastPrice": 0.14,
               "volume": 651,
               "openInterest": 735,
-              "iv": 72.0,
+              "iv": 80.0,
               "delta": 0.05
             },
             {
@@ -1877,7 +2155,7 @@
               "lastPrice": 0.12,
               "volume": 724,
               "openInterest": 1437,
-              "iv": 76.0,
+              "iv": 85.0,
               "delta": 0.05
             },
             {
@@ -1888,7 +2166,7 @@
               "lastPrice": 0.1,
               "volume": 791,
               "openInterest": 122,
-              "iv": 82.0,
+              "iv": 91.0,
               "delta": 0.05
             },
             {
@@ -1899,7 +2177,7 @@
               "lastPrice": 0.09,
               "volume": 423,
               "openInterest": 824,
-              "iv": 84.0,
+              "iv": 94.0,
               "delta": 0.05
             }
           ]
@@ -1938,7 +2216,7 @@
               "lastPrice": 0.07,
               "volume": 8,
               "openInterest": 90,
-              "iv": 89.0,
+              "iv": 100.0,
               "delta": -0.05
             },
             {
@@ -1949,7 +2227,7 @@
               "lastPrice": 0.07,
               "volume": 19,
               "openInterest": 171,
-              "iv": 89.0,
+              "iv": 100.0,
               "delta": -0.05
             },
             {
@@ -1960,7 +2238,7 @@
               "lastPrice": 0.08,
               "volume": 31,
               "openInterest": 56,
-              "iv": 88.0,
+              "iv": 98.0,
               "delta": -0.05
             },
             {
@@ -1971,7 +2249,7 @@
               "lastPrice": 0.07,
               "volume": 61,
               "openInterest": 133,
-              "iv": 84.0,
+              "iv": 94.0,
               "delta": -0.05
             },
             {
@@ -1982,7 +2260,7 @@
               "lastPrice": 0.45,
               "volume": 2,
               "openInterest": 41,
-              "iv": 89.0,
+              "iv": 100.0,
               "delta": -0.05
             },
             {
@@ -1993,7 +2271,7 @@
               "lastPrice": 0.11,
               "volume": 120,
               "openInterest": 80,
-              "iv": 85.0,
+              "iv": 95.0,
               "delta": -0.05
             },
             {
@@ -2004,7 +2282,7 @@
               "lastPrice": 0.1,
               "volume": 17,
               "openInterest": 25,
-              "iv": 83.0,
+              "iv": 93.0,
               "delta": -0.05
             },
             {
@@ -2015,7 +2293,7 @@
               "lastPrice": 0.17,
               "volume": 453,
               "openInterest": 308,
-              "iv": 87.0,
+              "iv": 97.0,
               "delta": -0.05
             },
             {
@@ -2026,7 +2304,7 @@
               "lastPrice": 0.13,
               "volume": 53,
               "openInterest": 20,
-              "iv": 83.0,
+              "iv": 93.0,
               "delta": -0.05
             },
             {
@@ -2037,7 +2315,7 @@
               "lastPrice": 0.18,
               "volume": 31,
               "openInterest": 114,
-              "iv": 85.0,
+              "iv": 95.0,
               "delta": -0.05
             },
             {
@@ -2048,7 +2326,7 @@
               "lastPrice": 0.15,
               "volume": 48,
               "openInterest": 74,
-              "iv": 81.0,
+              "iv": 90.0,
               "delta": -0.05
             },
             {
@@ -2059,7 +2337,7 @@
               "lastPrice": 0.17,
               "volume": 254,
               "openInterest": 975,
-              "iv": 80.0,
+              "iv": 89.0,
               "delta": -0.05
             },
             {
@@ -2070,7 +2348,7 @@
               "lastPrice": 0.2,
               "volume": 17,
               "openInterest": 62,
-              "iv": 75.0,
+              "iv": 84.0,
               "delta": -0.05
             },
             {
@@ -2081,7 +2359,7 @@
               "lastPrice": 0.32,
               "volume": 59,
               "openInterest": 315,
-              "iv": 77.0,
+              "iv": 86.0,
               "delta": -0.05
             },
             {
@@ -2092,7 +2370,7 @@
               "lastPrice": 0.21,
               "volume": 24,
               "openInterest": 90,
-              "iv": 76.0,
+              "iv": 85.0,
               "delta": -0.06
             },
             {
@@ -2103,7 +2381,7 @@
               "lastPrice": 0.2,
               "volume": 487,
               "openInterest": 257,
-              "iv": 76.0,
+              "iv": 85.0,
               "delta": -0.07
             },
             {
@@ -2114,7 +2392,7 @@
               "lastPrice": 0.33,
               "volume": 15,
               "openInterest": 180,
-              "iv": 72.0,
+              "iv": 80.0,
               "delta": -0.08
             },
             {
@@ -2125,7 +2403,7 @@
               "lastPrice": 0.31,
               "volume": 236,
               "openInterest": 241,
-              "iv": 71.0,
+              "iv": 79.0,
               "delta": -0.09
             },
             {
@@ -2136,7 +2414,7 @@
               "lastPrice": 0.29,
               "volume": 15,
               "openInterest": 43,
-              "iv": 74.0,
+              "iv": 83.0,
               "delta": -0.11
             },
             {
@@ -2147,7 +2425,7 @@
               "lastPrice": 0.38,
               "volume": 192,
               "openInterest": 377,
-              "iv": 75.0,
+              "iv": 84.0,
               "delta": -0.12
             },
             {
@@ -2158,7 +2436,7 @@
               "lastPrice": 0.42,
               "volume": 66,
               "openInterest": 174,
-              "iv": 69.0,
+              "iv": 77.0,
               "delta": -0.13
             },
             {
@@ -2169,7 +2447,7 @@
               "lastPrice": 0.44,
               "volume": 97,
               "openInterest": 248,
-              "iv": 69.0,
+              "iv": 77.0,
               "delta": -0.14
             },
             {
@@ -2180,7 +2458,7 @@
               "lastPrice": 0.46,
               "volume": 13,
               "openInterest": 10,
-              "iv": 68.0,
+              "iv": 76.0,
               "delta": -0.16
             },
             {
@@ -2191,7 +2469,7 @@
               "lastPrice": 0.55,
               "volume": 488,
               "openInterest": 146,
-              "iv": 68.0,
+              "iv": 76.0,
               "delta": -0.17
             },
             {
@@ -2202,7 +2480,7 @@
               "lastPrice": 0.5,
               "volume": 59,
               "openInterest": 207,
-              "iv": 65.0,
+              "iv": 73.0,
               "delta": -0.18
             },
             {
@@ -2213,7 +2491,7 @@
               "lastPrice": 0.8,
               "volume": 123,
               "openInterest": 38,
-              "iv": 66.0,
+              "iv": 74.0,
               "delta": -0.19
             },
             {
@@ -2224,7 +2502,7 @@
               "lastPrice": 0.7,
               "volume": 38,
               "openInterest": 11,
-              "iv": 66.0,
+              "iv": 74.0,
               "delta": -0.21
             },
             {
@@ -2235,7 +2513,7 @@
               "lastPrice": 0.97,
               "volume": 779,
               "openInterest": 62,
-              "iv": 65.0,
+              "iv": 72.0,
               "delta": -0.22
             },
             {
@@ -2246,7 +2524,7 @@
               "lastPrice": 1.18,
               "volume": 185,
               "openInterest": 22,
-              "iv": 64.0,
+              "iv": 71.0,
               "delta": -0.24
             },
             {
@@ -2257,7 +2535,7 @@
               "lastPrice": 1.25,
               "volume": 54,
               "openInterest": 18,
-              "iv": 63.0,
+              "iv": 70.0,
               "delta": -0.26
             },
             {
@@ -2268,7 +2546,7 @@
               "lastPrice": 1.61,
               "volume": 670,
               "openInterest": 78,
-              "iv": 65.0,
+              "iv": 72.0,
               "delta": -0.27
             },
             {
@@ -2279,7 +2557,7 @@
               "lastPrice": 2.05,
               "volume": 205,
               "openInterest": 2,
-              "iv": 62.0,
+              "iv": 69.0,
               "delta": -0.28
             },
             {
@@ -2290,7 +2568,7 @@
               "lastPrice": 1.74,
               "volume": 229,
               "openInterest": 2,
-              "iv": 61.0,
+              "iv": 68.0,
               "delta": -0.29
             },
             {
@@ -2301,7 +2579,7 @@
               "lastPrice": 2.12,
               "volume": 57,
               "openInterest": 0,
-              "iv": 63.0,
+              "iv": 70.0,
               "delta": -0.3
             },
             {
@@ -2312,7 +2590,7 @@
               "lastPrice": 2.6,
               "volume": 279,
               "openInterest": 29,
-              "iv": 61.0,
+              "iv": 68.0,
               "delta": -0.32
             },
             {
@@ -2323,7 +2601,7 @@
               "lastPrice": 3.45,
               "volume": 216,
               "openInterest": 13,
-              "iv": 62.0,
+              "iv": 70.0,
               "delta": -0.34
             },
             {
@@ -2334,7 +2612,7 @@
               "lastPrice": 3.5,
               "volume": 219,
               "openInterest": 1,
-              "iv": 60.0,
+              "iv": 67.0,
               "delta": -0.35
             },
             {
@@ -2345,7 +2623,7 @@
               "lastPrice": 4.2,
               "volume": 417,
               "openInterest": 5,
-              "iv": 60.0,
+              "iv": 67.0,
               "delta": -0.37
             },
             {
@@ -2356,7 +2634,7 @@
               "lastPrice": 4.4,
               "volume": 282,
               "openInterest": 2,
-              "iv": 59.0,
+              "iv": 66.0,
               "delta": -0.38
             },
             {
@@ -2367,7 +2645,7 @@
               "lastPrice": 5.5,
               "volume": 486,
               "openInterest": 3,
-              "iv": 59.0,
+              "iv": 66.0,
               "delta": -0.39
             },
             {
@@ -2378,7 +2656,7 @@
               "lastPrice": 6.89,
               "volume": 310,
               "openInterest": 4,
-              "iv": 60.0,
+              "iv": 67.0,
               "delta": -0.42
             },
             {
@@ -2389,7 +2667,7 @@
               "lastPrice": 8.2,
               "volume": 248,
               "openInterest": 7,
-              "iv": 56.0,
+              "iv": 62.0,
               "delta": -0.44
             },
             {
@@ -2400,7 +2678,7 @@
               "lastPrice": 10.0,
               "volume": 751,
               "openInterest": 4,
-              "iv": 58.0,
+              "iv": 65.0,
               "delta": -0.46
             },
             {
@@ -2411,7 +2689,7 @@
               "lastPrice": 14.0,
               "volume": 60,
               "openInterest": 1,
-              "iv": 59.0,
+              "iv": 66.0,
               "delta": -0.51
             },
             {
@@ -2422,7 +2700,7 @@
               "lastPrice": 20.55,
               "volume": 4,
               "openInterest": 1,
-              "iv": 60.0,
+              "iv": 67.0,
               "delta": -0.54
             },
             {
@@ -2433,7 +2711,7 @@
               "lastPrice": 32.8,
               "volume": 20,
               "openInterest": 1,
-              "iv": 65.0,
+              "iv": 72.0,
               "delta": -0.61
             },
             {
@@ -2444,7 +2722,7 @@
               "lastPrice": 129.5,
               "volume": 1,
               "openInterest": 0,
-              "iv": 69.0,
+              "iv": 77.0,
               "delta": -0.66
             },
             {
@@ -2455,7 +2733,7 @@
               "lastPrice": 55.5,
               "volume": 21,
               "openInterest": 0,
-              "iv": 73.0,
+              "iv": 81.0,
               "delta": -0.71
             }
           ],
@@ -2864,7 +3142,7 @@
               "lastPrice": 27.09,
               "volume": 70,
               "openInterest": 53,
-              "iv": 32.0,
+              "iv": 36.0,
               "delta": 0.67
             },
             {
@@ -2875,7 +3153,7 @@
               "lastPrice": 30.02,
               "volume": 346,
               "openInterest": 231,
-              "iv": 44.0,
+              "iv": 49.0,
               "delta": 0.66
             },
             {
@@ -2886,7 +3164,7 @@
               "lastPrice": 24.65,
               "volume": 423,
               "openInterest": 242,
-              "iv": 36.0,
+              "iv": 41.0,
               "delta": 0.63
             },
             {
@@ -2897,7 +3175,7 @@
               "lastPrice": 24.35,
               "volume": 148,
               "openInterest": 13,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": 0.62
             },
             {
@@ -2908,7 +3186,7 @@
               "lastPrice": 22.63,
               "volume": 491,
               "openInterest": 52,
-              "iv": 48.0,
+              "iv": 52.0,
               "delta": 0.61
             },
             {
@@ -2919,7 +3197,7 @@
               "lastPrice": 24.33,
               "volume": 243,
               "openInterest": 11,
-              "iv": 48.0,
+              "iv": 53.0,
               "delta": 0.6
             },
             {
@@ -2930,7 +3208,7 @@
               "lastPrice": 24.9,
               "volume": 469,
               "openInterest": 195,
-              "iv": 49.0,
+              "iv": 54.0,
               "delta": 0.58
             },
             {
@@ -2941,7 +3219,7 @@
               "lastPrice": 17.4,
               "volume": 146,
               "openInterest": 26,
-              "iv": 48.0,
+              "iv": 53.0,
               "delta": 0.57
             },
             {
@@ -2952,7 +3230,7 @@
               "lastPrice": 15.9,
               "volume": 342,
               "openInterest": 45,
-              "iv": 49.0,
+              "iv": 54.0,
               "delta": 0.56
             },
             {
@@ -2963,7 +3241,7 @@
               "lastPrice": 18.85,
               "volume": 188,
               "openInterest": 12,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": 0.55
             },
             {
@@ -2974,7 +3252,7 @@
               "lastPrice": 16.55,
               "volume": 1891,
               "openInterest": 401,
-              "iv": 51.0,
+              "iv": 57.0,
               "delta": 0.54
             },
             {
@@ -2985,7 +3263,7 @@
               "lastPrice": 14.95,
               "volume": 415,
               "openInterest": 10,
-              "iv": 51.0,
+              "iv": 57.0,
               "delta": 0.52
             },
             {
@@ -2996,7 +3274,7 @@
               "lastPrice": 14.11,
               "volume": 391,
               "openInterest": 54,
-              "iv": 53.0,
+              "iv": 59.0,
               "delta": 0.51
             },
             {
@@ -3007,7 +3285,7 @@
               "lastPrice": 12.25,
               "volume": 175,
               "openInterest": 169,
-              "iv": 52.0,
+              "iv": 59.0,
               "delta": 0.5
             },
             {
@@ -3018,7 +3296,7 @@
               "lastPrice": 11.4,
               "volume": 1487,
               "openInterest": 58,
-              "iv": 51.0,
+              "iv": 57.0,
               "delta": 0.49
             },
             {
@@ -3029,7 +3307,7 @@
               "lastPrice": 8.66,
               "volume": 473,
               "openInterest": 27,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": 0.46
             },
             {
@@ -3040,7 +3318,7 @@
               "lastPrice": 7.9,
               "volume": 763,
               "openInterest": 486,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": 0.44
             },
             {
@@ -3051,7 +3329,7 @@
               "lastPrice": 5.7,
               "volume": 422,
               "openInterest": 36,
-              "iv": 53.0,
+              "iv": 60.0,
               "delta": 0.41
             },
             {
@@ -3062,7 +3340,7 @@
               "lastPrice": 4.9,
               "volume": 409,
               "openInterest": 8,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": 0.4
             },
             {
@@ -3073,7 +3351,7 @@
               "lastPrice": 5.05,
               "volume": 437,
               "openInterest": 49,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": 0.39
             },
             {
@@ -3084,7 +3362,7 @@
               "lastPrice": 3.45,
               "volume": 1659,
               "openInterest": 324,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": 0.36
             },
             {
@@ -3095,7 +3373,7 @@
               "lastPrice": 3.45,
               "volume": 98,
               "openInterest": 39,
-              "iv": 54.0,
+              "iv": 61.0,
               "delta": 0.35
             },
             {
@@ -3106,7 +3384,7 @@
               "lastPrice": 2.72,
               "volume": 299,
               "openInterest": 13,
-              "iv": 51.0,
+              "iv": 57.0,
               "delta": 0.34
             },
             {
@@ -3117,7 +3395,7 @@
               "lastPrice": 2.33,
               "volume": 255,
               "openInterest": 2,
-              "iv": 51.0,
+              "iv": 57.0,
               "delta": 0.33
             },
             {
@@ -3128,7 +3406,7 @@
               "lastPrice": 1.89,
               "volume": 273,
               "openInterest": 5,
-              "iv": 52.0,
+              "iv": 58.0,
               "delta": 0.31
             },
             {
@@ -3139,7 +3417,7 @@
               "lastPrice": 1.5,
               "volume": 909,
               "openInterest": 253,
-              "iv": 52.0,
+              "iv": 58.0,
               "delta": 0.29
             },
             {
@@ -3150,7 +3428,7 @@
               "lastPrice": 1.53,
               "volume": 50,
               "openInterest": 4,
-              "iv": 53.0,
+              "iv": 59.0,
               "delta": 0.28
             },
             {
@@ -3161,7 +3439,7 @@
               "lastPrice": 1.07,
               "volume": 184,
               "openInterest": 35,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": 0.26
             },
             {
@@ -3172,7 +3450,7 @@
               "lastPrice": 0.99,
               "volume": 12,
               "openInterest": 1,
-              "iv": 53.0,
+              "iv": 60.0,
               "delta": 0.25
             },
             {
@@ -3183,7 +3461,7 @@
               "lastPrice": 0.9,
               "volume": 80,
               "openInterest": 9,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": 0.24
             },
             {
@@ -3194,7 +3472,7 @@
               "lastPrice": 0.6,
               "volume": 35,
               "openInterest": 7,
-              "iv": 55.0,
+              "iv": 61.0,
               "delta": 0.21
             },
             {
@@ -3205,7 +3483,7 @@
               "lastPrice": 0.6,
               "volume": 80,
               "openInterest": 27,
-              "iv": 55.0,
+              "iv": 61.0,
               "delta": 0.19
             },
             {
@@ -3216,7 +3494,7 @@
               "lastPrice": 0.28,
               "volume": 91,
               "openInterest": 20,
-              "iv": 55.0,
+              "iv": 62.0,
               "delta": 0.14
             },
             {
@@ -3227,7 +3505,7 @@
               "lastPrice": 0.18,
               "volume": 61,
               "openInterest": 7,
-              "iv": 58.0,
+              "iv": 64.0,
               "delta": 0.07
             }
           ]
@@ -3236,737 +3514,19 @@
     },
     "AAPL": {
       "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "price": 328.73,
+      "name": "AAPL Inc.",
+      "price": 0.0,
       "change": 0.0,
       "change_pct": 0.0,
       "iv": 45.0,
       "ivr": 50,
       "hv": 38.0,
-      "cap": "$4.78T",
+      "cap": "N/A",
       "sector": "Technology",
-      "industry": "Consumer Electronics",
+      "industry": "General",
       "earnings_date": "",
-      "expirations": [
-        "2026-12-18",
-        "2026-12-21",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-31",
-        "2027-01-08"
-      ],
-      "chains": {
-        "2026-12-21": {
-          "puts": [
-            {
-              "strike": 275.0,
-              "bid": 0.0,
-              "ask": 0.42,
-              "mid": 0.21,
-              "lastPrice": 0.16,
-              "volume": 2,
-              "openInterest": 0,
-              "iv": 75.0,
-              "delta": -0.09
-            },
-            {
-              "strike": 280.0,
-              "bid": 0.0,
-              "ask": 0.39,
-              "mid": 0.2,
-              "lastPrice": 0.02,
-              "volume": 3,
-              "openInterest": 5,
-              "iv": 68.0,
-              "delta": -0.13
-            },
-            {
-              "strike": 285.0,
-              "bid": 0.0,
-              "ask": 0.08,
-              "mid": 0.04,
-              "lastPrice": 0.02,
-              "volume": 3,
-              "openInterest": 0,
-              "iv": 54.0,
-              "delta": -0.17
-            },
-            {
-              "strike": 290.0,
-              "bid": 0.0,
-              "ask": 0.28,
-              "mid": 0.14,
-              "lastPrice": 0.05,
-              "volume": 3,
-              "openInterest": 42,
-              "iv": 52.0,
-              "delta": -0.21
-            },
-            {
-              "strike": 295.0,
-              "bid": 0.0,
-              "ask": 0.07,
-              "mid": 0.04,
-              "lastPrice": 0.03,
-              "volume": 5,
-              "openInterest": 14,
-              "iv": 42.0,
-              "delta": -0.24
-            },
-            {
-              "strike": 300.0,
-              "bid": 0.0,
-              "ask": 0.07,
-              "mid": 0.04,
-              "lastPrice": 0.02,
-              "volume": 61,
-              "openInterest": 0,
-              "iv": 36.0,
-              "delta": -0.28
-            },
-            {
-              "strike": 305.0,
-              "bid": 0.02,
-              "ask": 0.07,
-              "mid": 0.05,
-              "lastPrice": 0.04,
-              "volume": 55,
-              "openInterest": 301,
-              "iv": 30.0,
-              "delta": -0.32
-            },
-            {
-              "strike": 310.0,
-              "bid": 0.06,
-              "ask": 0.14,
-              "mid": 0.1,
-              "lastPrice": 0.12,
-              "volume": 920,
-              "openInterest": 280,
-              "iv": 28.0,
-              "delta": -0.36
-            },
-            {
-              "strike": 312.5,
-              "bid": 0.14,
-              "ask": 0.2,
-              "mid": 0.17,
-              "lastPrice": 0.19,
-              "volume": 326,
-              "openInterest": 46,
-              "iv": 26.0,
-              "delta": -0.38
-            },
-            {
-              "strike": 315.0,
-              "bid": 0.2,
-              "ask": 0.33,
-              "mid": 0.27,
-              "lastPrice": 0.25,
-              "volume": 755,
-              "openInterest": 796,
-              "iv": 25.0,
-              "delta": -0.4
-            },
-            {
-              "strike": 317.5,
-              "bid": 0.34,
-              "ask": 0.51,
-              "mid": 0.43,
-              "lastPrice": 0.41,
-              "volume": 740,
-              "openInterest": 1177,
-              "iv": 25.0,
-              "delta": -0.41
-            },
-            {
-              "strike": 320.0,
-              "bid": 0.6,
-              "ask": 0.87,
-              "mid": 0.73,
-              "lastPrice": 0.62,
-              "volume": 858,
-              "openInterest": 0,
-              "iv": 25.0,
-              "delta": -0.43
-            },
-            {
-              "strike": 322.5,
-              "bid": 0.79,
-              "ask": 1.29,
-              "mid": 1.04,
-              "lastPrice": 1.11,
-              "volume": 460,
-              "openInterest": 37,
-              "iv": 24.0,
-              "delta": -0.45
-            },
-            {
-              "strike": 325.0,
-              "bid": 1.56,
-              "ask": 1.88,
-              "mid": 1.72,
-              "lastPrice": 1.7,
-              "volume": 2143,
-              "openInterest": 424,
-              "iv": 22.0,
-              "delta": -0.47
-            },
-            {
-              "strike": 327.5,
-              "bid": 2.28,
-              "ask": 2.76,
-              "mid": 2.52,
-              "lastPrice": 2.86,
-              "volume": 1020,
-              "openInterest": 0,
-              "iv": 22.0,
-              "delta": -0.49
-            },
-            {
-              "strike": 330.0,
-              "bid": 3.05,
-              "ask": 4.4,
-              "mid": 3.73,
-              "lastPrice": 3.75,
-              "volume": 419,
-              "openInterest": 0,
-              "iv": 24.0,
-              "delta": -0.51
-            },
-            {
-              "strike": 332.5,
-              "bid": 4.9,
-              "ask": 5.95,
-              "mid": 5.43,
-              "lastPrice": 5.66,
-              "volume": 71,
-              "openInterest": 0,
-              "iv": 24.0,
-              "delta": -0.53
-            },
-            {
-              "strike": 335.0,
-              "bid": 6.2,
-              "ask": 8.5,
-              "mid": 7.35,
-              "lastPrice": 6.69,
-              "volume": 21,
-              "openInterest": 306,
-              "iv": 30.0,
-              "delta": -0.55
-            },
-            {
-              "strike": 337.5,
-              "bid": 8.35,
-              "ask": 10.65,
-              "mid": 9.5,
-              "lastPrice": 9.1,
-              "volume": 35,
-              "openInterest": 552,
-              "iv": 33.0,
-              "delta": -0.57
-            },
-            {
-              "strike": 340.0,
-              "bid": 10.7,
-              "ask": 12.55,
-              "mid": 11.62,
-              "lastPrice": 12.15,
-              "volume": 33,
-              "openInterest": 262,
-              "iv": 32.0,
-              "delta": -0.59
-            },
-            {
-              "strike": 342.5,
-              "bid": 13.0,
-              "ask": 15.4,
-              "mid": 14.2,
-              "lastPrice": 13.38,
-              "volume": 12,
-              "openInterest": 0,
-              "iv": 40.0,
-              "delta": -0.6
-            },
-            {
-              "strike": 345.0,
-              "bid": 15.7,
-              "ask": 17.9,
-              "mid": 16.8,
-              "lastPrice": 16.08,
-              "volume": 16,
-              "openInterest": 76,
-              "iv": 44.0,
-              "delta": -0.62
-            },
-            {
-              "strike": 347.5,
-              "bid": 18.0,
-              "ask": 20.45,
-              "mid": 19.23,
-              "lastPrice": 19.7,
-              "volume": 61,
-              "openInterest": 23,
-              "iv": 49.0,
-              "delta": -0.64
-            },
-            {
-              "strike": 350.0,
-              "bid": 20.7,
-              "ask": 23.0,
-              "mid": 21.85,
-              "lastPrice": 22.0,
-              "volume": 26,
-              "openInterest": 0,
-              "iv": 53.0,
-              "delta": -0.66
-            },
-            {
-              "strike": 352.5,
-              "bid": 23.0,
-              "ask": 25.4,
-              "mid": 24.2,
-              "lastPrice": 24.25,
-              "volume": 30,
-              "openInterest": 0,
-              "iv": 56.0,
-              "delta": -0.68
-            },
-            {
-              "strike": 355.0,
-              "bid": 25.7,
-              "ask": 27.9,
-              "mid": 26.8,
-              "lastPrice": 26.74,
-              "volume": 92,
-              "openInterest": 16,
-              "iv": 60.0,
-              "delta": -0.7
-            },
-            {
-              "strike": 357.5,
-              "bid": 28.0,
-              "ask": 30.95,
-              "mid": 29.48,
-              "lastPrice": 29.06,
-              "volume": 64,
-              "openInterest": 0,
-              "iv": 50.0,
-              "delta": -0.72
-            },
-            {
-              "strike": 360.0,
-              "bid": 30.7,
-              "ask": 32.9,
-              "mid": 31.8,
-              "lastPrice": 31.05,
-              "volume": 368,
-              "openInterest": 0,
-              "iv": 50.0,
-              "delta": -0.74
-            },
-            {
-              "strike": 362.5,
-              "bid": 33.0,
-              "ask": 35.4,
-              "mid": 34.2,
-              "lastPrice": 33.79,
-              "volume": 530,
-              "openInterest": 0,
-              "iv": 51.0,
-              "delta": -0.76
-            },
-            {
-              "strike": 365.0,
-              "bid": 35.7,
-              "ask": 37.9,
-              "mid": 36.8,
-              "lastPrice": 36.16,
-              "volume": 758,
-              "openInterest": 0,
-              "iv": 56.0,
-              "delta": -0.78
-            }
-          ],
-          "calls": [
-            {
-              "strike": 285.0,
-              "bid": 41.65,
-              "ask": 44.5,
-              "mid": 43.08,
-              "lastPrice": 44.03,
-              "volume": 18,
-              "openInterest": 7,
-              "iv": 79.0,
-              "delta": 0.83
-            },
-            {
-              "strike": 290.0,
-              "bid": 37.25,
-              "ask": 39.3,
-              "mid": 38.27,
-              "lastPrice": 38.79,
-              "volume": 14,
-              "openInterest": 0,
-              "iv": 67.0,
-              "delta": 0.79
-            },
-            {
-              "strike": 295.0,
-              "bid": 32.25,
-              "ask": 34.5,
-              "mid": 33.38,
-              "lastPrice": 34.05,
-              "volume": 8,
-              "openInterest": 41,
-              "iv": 64.0,
-              "delta": 0.76
-            },
-            {
-              "strike": 305.0,
-              "bid": 22.3,
-              "ask": 24.55,
-              "mid": 23.43,
-              "lastPrice": 23.67,
-              "volume": 30,
-              "openInterest": 0,
-              "iv": 49.0,
-              "delta": 0.68
-            },
-            {
-              "strike": 310.0,
-              "bid": 17.55,
-              "ask": 19.65,
-              "mid": 18.6,
-              "lastPrice": 18.25,
-              "volume": 26,
-              "openInterest": 60,
-              "iv": 42.0,
-              "delta": 0.64
-            },
-            {
-              "strike": 312.5,
-              "bid": 14.95,
-              "ask": 17.3,
-              "mid": 16.12,
-              "lastPrice": 15.15,
-              "volume": 73,
-              "openInterest": 29,
-              "iv": 40.0,
-              "delta": 0.62
-            },
-            {
-              "strike": 315.0,
-              "bid": 12.5,
-              "ask": 14.85,
-              "mid": 13.68,
-              "lastPrice": 14.46,
-              "volume": 131,
-              "openInterest": 0,
-              "iv": 36.0,
-              "delta": 0.6
-            },
-            {
-              "strike": 317.5,
-              "bid": 10.15,
-              "ask": 12.1,
-              "mid": 11.12,
-              "lastPrice": 11.22,
-              "volume": 68,
-              "openInterest": 0,
-              "iv": 29.0,
-              "delta": 0.59
-            },
-            {
-              "strike": 320.0,
-              "bid": 8.0,
-              "ask": 10.1,
-              "mid": 9.05,
-              "lastPrice": 8.9,
-              "volume": 69,
-              "openInterest": 100,
-              "iv": 29.0,
-              "delta": 0.57
-            },
-            {
-              "strike": 322.5,
-              "bid": 6.15,
-              "ask": 7.85,
-              "mid": 7.0,
-              "lastPrice": 6.96,
-              "volume": 332,
-              "openInterest": 72,
-              "iv": 26.0,
-              "delta": 0.55
-            },
-            {
-              "strike": 327.5,
-              "bid": 3.4,
-              "ask": 3.4,
-              "mid": 3.4,
-              "lastPrice": 3.2,
-              "volume": 1833,
-              "openInterest": 34,
-              "iv": 18.0,
-              "delta": 0.51
-            },
-            {
-              "strike": 330.0,
-              "bid": 2.2,
-              "ask": 2.67,
-              "mid": 2.44,
-              "lastPrice": 2.5,
-              "volume": 5764,
-              "openInterest": 435,
-              "iv": 21.0,
-              "delta": 0.49
-            },
-            {
-              "strike": 332.5,
-              "bid": 1.37,
-              "ask": 1.25,
-              "mid": 1.31,
-              "lastPrice": 1.53,
-              "volume": 4487,
-              "openInterest": 1143,
-              "iv": 18.0,
-              "delta": 0.47
-            },
-            {
-              "strike": 335.0,
-              "bid": 0.8,
-              "ask": 0.9,
-              "mid": 0.85,
-              "lastPrice": 0.85,
-              "volume": 3427,
-              "openInterest": 0,
-              "iv": 20.0,
-              "delta": 0.45
-            },
-            {
-              "strike": 337.5,
-              "bid": 0.35,
-              "ask": 0.55,
-              "mid": 0.45,
-              "lastPrice": 0.44,
-              "volume": 2991,
-              "openInterest": 16,
-              "iv": 20.0,
-              "delta": 0.43
-            },
-            {
-              "strike": 340.0,
-              "bid": 0.17,
-              "ask": 0.26,
-              "mid": 0.22,
-              "lastPrice": 0.18,
-              "volume": 2776,
-              "openInterest": 849,
-              "iv": 20.0,
-              "delta": 0.41
-            },
-            {
-              "strike": 342.5,
-              "bid": 0.04,
-              "ask": 0.13,
-              "mid": 0.09,
-              "lastPrice": 0.1,
-              "volume": 950,
-              "openInterest": 611,
-              "iv": 20.0,
-              "delta": 0.4
-            },
-            {
-              "strike": 345.0,
-              "bid": 0.01,
-              "ask": 0.06,
-              "mid": 0.03,
-              "lastPrice": 0.05,
-              "volume": 1389,
-              "openInterest": 343,
-              "iv": 20.0,
-              "delta": 0.38
-            },
-            {
-              "strike": 347.5,
-              "bid": 0.01,
-              "ask": 0.07,
-              "mid": 0.04,
-              "lastPrice": 0.04,
-              "volume": 261,
-              "openInterest": 235,
-              "iv": 23.0,
-              "delta": 0.36
-            },
-            {
-              "strike": 350.0,
-              "bid": 0.01,
-              "ask": 0.02,
-              "mid": 0.01,
-              "lastPrice": 0.01,
-              "volume": 590,
-              "openInterest": 915,
-              "iv": 22.0,
-              "delta": 0.34
-            },
-            {
-              "strike": 352.5,
-              "bid": 0.01,
-              "ask": 0.04,
-              "mid": 0.03,
-              "lastPrice": 0.07,
-              "volume": 92,
-              "openInterest": 173,
-              "iv": 26.0,
-              "delta": 0.32
-            },
-            {
-              "strike": 355.0,
-              "bid": 0.0,
-              "ask": 0.08,
-              "mid": 0.04,
-              "lastPrice": 0.01,
-              "volume": 4,
-              "openInterest": 0,
-              "iv": 31.0,
-              "delta": 0.3
-            },
-            {
-              "strike": 357.5,
-              "bid": 0.0,
-              "ask": 0.25,
-              "mid": 0.12,
-              "lastPrice": 0.12,
-              "volume": 30,
-              "openInterest": 93,
-              "iv": 40.0,
-              "delta": 0.28
-            },
-            {
-              "strike": 360.0,
-              "bid": 0.0,
-              "ask": 0.02,
-              "mid": 0.01,
-              "lastPrice": 0.02,
-              "volume": 9,
-              "openInterest": 84,
-              "iv": 30.0,
-              "delta": 0.26
-            },
-            {
-              "strike": 362.5,
-              "bid": 0.0,
-              "ask": 0.15,
-              "mid": 0.07,
-              "lastPrice": 0.02,
-              "volume": 10,
-              "openInterest": 0,
-              "iv": 42.0,
-              "delta": 0.24
-            },
-            {
-              "strike": 365.0,
-              "bid": 0.0,
-              "ask": 0.22,
-              "mid": 0.11,
-              "lastPrice": 0.01,
-              "volume": 2,
-              "openInterest": 151,
-              "iv": 47.0,
-              "delta": 0.22
-            },
-            {
-              "strike": 367.5,
-              "bid": 0.0,
-              "ask": 0.02,
-              "mid": 0.01,
-              "lastPrice": 0.05,
-              "volume": 2,
-              "openInterest": 0,
-              "iv": 36.0,
-              "delta": 0.21
-            },
-            {
-              "strike": 370.0,
-              "bid": 0.0,
-              "ask": 0.05,
-              "mid": 0.03,
-              "lastPrice": 0.02,
-              "volume": 4,
-              "openInterest": 233,
-              "iv": 42.0,
-              "delta": 0.19
-            },
-            {
-              "strike": 372.5,
-              "bid": 0.0,
-              "ask": 0.51,
-              "mid": 0.26,
-              "lastPrice": 0.02,
-              "volume": 1,
-              "openInterest": 0,
-              "iv": 56.0,
-              "delta": 0.17
-            },
-            {
-              "strike": 375.0,
-              "bid": 0.0,
-              "ask": 0.51,
-              "mid": 0.26,
-              "lastPrice": 0.05,
-              "volume": 14,
-              "openInterest": 0,
-              "iv": 59.0,
-              "delta": 0.15
-            },
-            {
-              "strike": 377.5,
-              "bid": 0.0,
-              "ask": 0.52,
-              "mid": 0.26,
-              "lastPrice": 0.03,
-              "volume": 2,
-              "openInterest": 5,
-              "iv": 61.0,
-              "delta": 0.13
-            },
-            {
-              "strike": 380.0,
-              "bid": 0.0,
-              "ask": 0.1,
-              "mid": 0.05,
-              "lastPrice": 0.02,
-              "volume": 5,
-              "openInterest": 27,
-              "iv": 51.0,
-              "delta": 0.11
-            },
-            {
-              "strike": 382.5,
-              "bid": 0.0,
-              "ask": 0.41,
-              "mid": 0.2,
-              "lastPrice": 0.01,
-              "volume": 1,
-              "openInterest": 0,
-              "iv": 71.0,
-              "delta": 0.09
-            },
-            {
-              "strike": 385.0,
-              "bid": 0.0,
-              "ask": 0.52,
-              "mid": 0.26,
-              "lastPrice": 0.02,
-              "volume": 1,
-              "openInterest": 0,
-              "iv": 77.0,
-              "delta": 0.07
-            }
-          ]
-        }
-      }
+      "expirations": [],
+      "chains": {}
     },
     "TSLA": {
       "ticker": "TSLA",
@@ -4000,7 +3560,7 @@
               "lastPrice": 0.06,
               "volume": 1,
               "openInterest": 22,
-              "iv": 93.0,
+              "iv": 104.0,
               "delta": -0.05
             },
             {
@@ -4011,7 +3571,7 @@
               "lastPrice": 0.03,
               "volume": 27,
               "openInterest": 76,
-              "iv": 109.0,
+              "iv": 122.0,
               "delta": -0.05
             },
             {
@@ -4022,7 +3582,7 @@
               "lastPrice": 0.17,
               "volume": 2,
               "openInterest": 101,
-              "iv": 82.0,
+              "iv": 92.0,
               "delta": -0.05
             },
             {
@@ -4033,7 +3593,7 @@
               "lastPrice": 0.11,
               "volume": 3,
               "openInterest": 3,
-              "iv": 102.0,
+              "iv": 114.0,
               "delta": -0.05
             },
             {
@@ -4044,7 +3604,7 @@
               "lastPrice": 0.03,
               "volume": 263,
               "openInterest": 557,
-              "iv": 75.0,
+              "iv": 84.0,
               "delta": -0.05
             },
             {
@@ -4055,7 +3615,7 @@
               "lastPrice": 0.1,
               "volume": 11,
               "openInterest": 42,
-              "iv": 100.0,
+              "iv": 111.0,
               "delta": -0.05
             },
             {
@@ -4066,7 +3626,7 @@
               "lastPrice": 0.01,
               "volume": 55,
               "openInterest": 86,
-              "iv": 81.0,
+              "iv": 91.0,
               "delta": -0.05
             },
             {
@@ -4077,7 +3637,7 @@
               "lastPrice": 0.02,
               "volume": 6,
               "openInterest": 1517,
-              "iv": 87.0,
+              "iv": 98.0,
               "delta": -0.05
             },
             {
@@ -4088,7 +3648,7 @@
               "lastPrice": 0.04,
               "volume": 49,
               "openInterest": 83,
-              "iv": 71.0,
+              "iv": 80.0,
               "delta": -0.06
             },
             {
@@ -4099,7 +3659,7 @@
               "lastPrice": 0.13,
               "volume": 12,
               "openInterest": 9,
-              "iv": 78.0,
+              "iv": 87.0,
               "delta": -0.08
             },
             {
@@ -4110,7 +3670,7 @@
               "lastPrice": 0.12,
               "volume": 1,
               "openInterest": 353,
-              "iv": 75.0,
+              "iv": 83.0,
               "delta": -0.09
             },
             {
@@ -4121,7 +3681,7 @@
               "lastPrice": 0.26,
               "volume": 17,
               "openInterest": 81,
-              "iv": 78.0,
+              "iv": 87.0,
               "delta": -0.11
             },
             {
@@ -4132,7 +3692,7 @@
               "lastPrice": 0.06,
               "volume": 147,
               "openInterest": 302,
-              "iv": 63.0,
+              "iv": 71.0,
               "delta": -0.13
             },
             {
@@ -4143,7 +3703,7 @@
               "lastPrice": 0.09,
               "volume": 2,
               "openInterest": 8,
-              "iv": 57.0,
+              "iv": 63.0,
               "delta": -0.14
             },
             {
@@ -4154,7 +3714,7 @@
               "lastPrice": 0.14,
               "volume": 31,
               "openInterest": 159,
-              "iv": 59.0,
+              "iv": 66.0,
               "delta": -0.16
             },
             {
@@ -4165,7 +3725,7 @@
               "lastPrice": 0.09,
               "volume": 11,
               "openInterest": 113,
-              "iv": 52.0,
+              "iv": 58.0,
               "delta": -0.18
             },
             {
@@ -4176,7 +3736,7 @@
               "lastPrice": 0.11,
               "volume": 116,
               "openInterest": 383,
-              "iv": 51.0,
+              "iv": 57.0,
               "delta": -0.19
             },
             {
@@ -4187,7 +3747,7 @@
               "lastPrice": 0.13,
               "volume": 116,
               "openInterest": 133,
-              "iv": 51.0,
+              "iv": 55.0,
               "delta": -0.21
             },
             {
@@ -4198,7 +3758,7 @@
               "lastPrice": 0.14,
               "volume": 284,
               "openInterest": 272,
-              "iv": 49.0,
+              "iv": 53.0,
               "delta": -0.23
             },
             {
@@ -4209,7 +3769,7 @@
               "lastPrice": 0.14,
               "volume": 58,
               "openInterest": 96,
-              "iv": 49.0,
+              "iv": 53.0,
               "delta": -0.24
             },
             {
@@ -4220,7 +3780,7 @@
               "lastPrice": 0.21,
               "volume": 276,
               "openInterest": 733,
-              "iv": 46.0,
+              "iv": 50.0,
               "delta": -0.26
             },
             {
@@ -4231,7 +3791,7 @@
               "lastPrice": 0.34,
               "volume": 904,
               "openInterest": 415,
-              "iv": 45.0,
+              "iv": 50.0,
               "delta": -0.29
             },
             {
@@ -4242,7 +3802,7 @@
               "lastPrice": 0.39,
               "volume": 155,
               "openInterest": 254,
-              "iv": 46.0,
+              "iv": 51.0,
               "delta": -0.31
             },
             {
@@ -4253,7 +3813,7 @@
               "lastPrice": 0.55,
               "volume": 1587,
               "openInterest": 801,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": -0.33
             },
             {
@@ -4264,7 +3824,7 @@
               "lastPrice": 0.7,
               "volume": 199,
               "openInterest": 110,
-              "iv": 41.0,
+              "iv": 46.0,
               "delta": -0.34
             },
             {
@@ -4275,7 +3835,7 @@
               "lastPrice": 0.76,
               "volume": 1083,
               "openInterest": 689,
-              "iv": 41.0,
+              "iv": 46.0,
               "delta": -0.36
             },
             {
@@ -4286,7 +3846,7 @@
               "lastPrice": 1.1,
               "volume": 225,
               "openInterest": 153,
-              "iv": 40.0,
+              "iv": 45.0,
               "delta": -0.38
             },
             {
@@ -4297,7 +3857,7 @@
               "lastPrice": 1.45,
               "volume": 2609,
               "openInterest": 786,
-              "iv": 39.0,
+              "iv": 43.0,
               "delta": -0.39
             },
             {
@@ -4308,7 +3868,7 @@
               "lastPrice": 2.09,
               "volume": 438,
               "openInterest": 403,
-              "iv": 40.0,
+              "iv": 44.0,
               "delta": -0.41
             },
             {
@@ -4319,7 +3879,7 @@
               "lastPrice": 2.35,
               "volume": 2735,
               "openInterest": 521,
-              "iv": 38.0,
+              "iv": 42.0,
               "delta": -0.43
             },
             {
@@ -4330,7 +3890,7 @@
               "lastPrice": 2.97,
               "volume": 241,
               "openInterest": 567,
-              "iv": 38.0,
+              "iv": 42.0,
               "delta": -0.44
             },
             {
@@ -4341,7 +3901,7 @@
               "lastPrice": 3.95,
               "volume": 1230,
               "openInterest": 232,
-              "iv": 37.0,
+              "iv": 42.0,
               "delta": -0.46
             },
             {
@@ -4352,7 +3912,7 @@
               "lastPrice": 4.7,
               "volume": 901,
               "openInterest": 67,
-              "iv": 37.0,
+              "iv": 42.0,
               "delta": -0.48
             },
             {
@@ -4363,7 +3923,7 @@
               "lastPrice": 5.71,
               "volume": 3956,
               "openInterest": 276,
-              "iv": 38.0,
+              "iv": 42.0,
               "delta": -0.49
             },
             {
@@ -4374,7 +3934,7 @@
               "lastPrice": 8.2,
               "volume": 679,
               "openInterest": 46,
-              "iv": 38.0,
+              "iv": 43.0,
               "delta": -0.53
             },
             {
@@ -4385,7 +3945,7 @@
               "lastPrice": 9.66,
               "volume": 78,
               "openInterest": 35,
-              "iv": 41.0,
+              "iv": 46.0,
               "delta": -0.54
             },
             {
@@ -4396,7 +3956,7 @@
               "lastPrice": 13.81,
               "volume": 54,
               "openInterest": 20,
-              "iv": 41.0,
+              "iv": 46.0,
               "delta": -0.56
             },
             {
@@ -4407,7 +3967,7 @@
               "lastPrice": 14.59,
               "volume": 4,
               "openInterest": 19,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": -0.58
             },
             {
@@ -4418,7 +3978,7 @@
               "lastPrice": 14.75,
               "volume": 24,
               "openInterest": 26,
-              "iv": 53.0,
+              "iv": 59.0,
               "delta": -0.59
             },
             {
@@ -4429,7 +3989,7 @@
               "lastPrice": 17.0,
               "volume": 15,
               "openInterest": 44,
-              "iv": 55.0,
+              "iv": 61.0,
               "delta": -0.61
             },
             {
@@ -4440,7 +4000,7 @@
               "lastPrice": 19.5,
               "volume": 7,
               "openInterest": 36,
-              "iv": 57.0,
+              "iv": 64.0,
               "delta": -0.63
             },
             {
@@ -4451,7 +4011,7 @@
               "lastPrice": 20.2,
               "volume": 4,
               "openInterest": 2,
-              "iv": 59.0,
+              "iv": 66.0,
               "delta": -0.64
             },
             {
@@ -4462,7 +4022,7 @@
               "lastPrice": 22.83,
               "volume": 28,
               "openInterest": 0,
-              "iv": 62.0,
+              "iv": 69.0,
               "delta": -0.66
             },
             {
@@ -4473,7 +4033,7 @@
               "lastPrice": 39.35,
               "volume": 3,
               "openInterest": 3,
-              "iv": 67.0,
+              "iv": 75.0,
               "delta": -0.69
             },
             {
@@ -4484,7 +4044,7 @@
               "lastPrice": 33.65,
               "volume": 5,
               "openInterest": 14,
-              "iv": 73.0,
+              "iv": 82.0,
               "delta": -0.73
             },
             {
@@ -4495,7 +4055,7 @@
               "lastPrice": 38.32,
               "volume": 1,
               "openInterest": 3,
-              "iv": 80.0,
+              "iv": 89.0,
               "delta": -0.76
             },
             {
@@ -4506,7 +4066,7 @@
               "lastPrice": 67.6,
               "volume": 0,
               "openInterest": 0,
-              "iv": 103.0,
+              "iv": 116.0,
               "delta": -0.89
             }
           ],
@@ -4519,7 +4079,7 @@
               "lastPrice": 63.58,
               "volume": 55,
               "openInterest": 25,
-              "iv": 143.0,
+              "iv": 160.0,
               "delta": 0.95
             },
             {
@@ -4530,7 +4090,7 @@
               "lastPrice": 60.39,
               "volume": 56,
               "openInterest": 20,
-              "iv": 140.0,
+              "iv": 157.0,
               "delta": 0.95
             },
             {
@@ -4541,7 +4101,7 @@
               "lastPrice": 59.37,
               "volume": 2,
               "openInterest": 18,
-              "iv": 93.0,
+              "iv": 104.0,
               "delta": 0.87
             },
             {
@@ -4552,7 +4112,7 @@
               "lastPrice": 56.3,
               "volume": 1,
               "openInterest": 13,
-              "iv": 104.0,
+              "iv": 117.0,
               "delta": 0.84
             },
             {
@@ -4563,7 +4123,7 @@
               "lastPrice": 38.09,
               "volume": 150,
               "openInterest": 19,
-              "iv": 101.0,
+              "iv": 113.0,
               "delta": 0.82
             },
             {
@@ -4574,7 +4134,7 @@
               "lastPrice": 45.55,
               "volume": 3,
               "openInterest": 13,
-              "iv": 97.0,
+              "iv": 108.0,
               "delta": 0.81
             },
             {
@@ -4585,7 +4145,7 @@
               "lastPrice": 34.0,
               "volume": 138,
               "openInterest": 17,
-              "iv": 93.0,
+              "iv": 104.0,
               "delta": 0.79
             },
             {
@@ -4596,7 +4156,7 @@
               "lastPrice": 32.5,
               "volume": 15,
               "openInterest": 44,
-              "iv": 89.0,
+              "iv": 99.0,
               "delta": 0.77
             },
             {
@@ -4607,7 +4167,7 @@
               "lastPrice": 28.89,
               "volume": 5,
               "openInterest": 56,
-              "iv": 69.0,
+              "iv": 77.0,
               "delta": 0.76
             },
             {
@@ -4618,7 +4178,7 @@
               "lastPrice": 37.36,
               "volume": 3,
               "openInterest": 78,
-              "iv": 82.0,
+              "iv": 91.0,
               "delta": 0.74
             },
             {
@@ -4629,7 +4189,7 @@
               "lastPrice": 33.6,
               "volume": 1,
               "openInterest": 4,
-              "iv": 78.0,
+              "iv": 87.0,
               "delta": 0.72
             },
             {
@@ -4640,7 +4200,7 @@
               "lastPrice": 28.63,
               "volume": 94,
               "openInterest": 94,
-              "iv": 58.0,
+              "iv": 65.0,
               "delta": 0.71
             },
             {
@@ -4651,7 +4211,7 @@
               "lastPrice": 30.51,
               "volume": 92,
               "openInterest": 24,
-              "iv": 62.0,
+              "iv": 69.0,
               "delta": 0.69
             },
             {
@@ -4662,7 +4222,7 @@
               "lastPrice": 26.0,
               "volume": 24,
               "openInterest": 134,
-              "iv": 47.0,
+              "iv": 52.0,
               "delta": 0.67
             },
             {
@@ -4673,7 +4233,7 @@
               "lastPrice": 23.5,
               "volume": 28,
               "openInterest": 75,
-              "iv": 45.0,
+              "iv": 50.0,
               "delta": 0.66
             },
             {
@@ -4684,7 +4244,7 @@
               "lastPrice": 21.3,
               "volume": 19,
               "openInterest": 134,
-              "iv": 60.0,
+              "iv": 67.0,
               "delta": 0.64
             },
             {
@@ -4695,7 +4255,7 @@
               "lastPrice": 19.85,
               "volume": 12,
               "openInterest": 137,
-              "iv": 43.0,
+              "iv": 49.0,
               "delta": 0.62
             },
             {
@@ -4706,7 +4266,7 @@
               "lastPrice": 17.3,
               "volume": 185,
               "openInterest": 402,
-              "iv": 45.0,
+              "iv": 50.0,
               "delta": 0.61
             },
             {
@@ -4717,7 +4277,7 @@
               "lastPrice": 15.96,
               "volume": 60,
               "openInterest": 120,
-              "iv": 43.0,
+              "iv": 48.0,
               "delta": 0.59
             },
             {
@@ -4728,7 +4288,7 @@
               "lastPrice": 13.5,
               "volume": 187,
               "openInterest": 833,
-              "iv": 39.0,
+              "iv": 44.0,
               "delta": 0.57
             },
             {
@@ -4739,7 +4299,7 @@
               "lastPrice": 11.55,
               "volume": 199,
               "openInterest": 168,
-              "iv": 47.0,
+              "iv": 53.0,
               "delta": 0.56
             },
             {
@@ -4750,7 +4310,7 @@
               "lastPrice": 9.4,
               "volume": 966,
               "openInterest": 547,
-              "iv": 38.0,
+              "iv": 43.0,
               "delta": 0.54
             },
             {
@@ -4761,7 +4321,7 @@
               "lastPrice": 8.0,
               "volume": 567,
               "openInterest": 172,
-              "iv": 37.0,
+              "iv": 42.0,
               "delta": 0.52
             },
             {
@@ -4772,7 +4332,7 @@
               "lastPrice": 6.85,
               "volume": 2350,
               "openInterest": 585,
-              "iv": 40.0,
+              "iv": 45.0,
               "delta": 0.51
             },
             {
@@ -4783,7 +4343,7 @@
               "lastPrice": 5.95,
               "volume": 2337,
               "openInterest": 310,
-              "iv": 38.0,
+              "iv": 42.0,
               "delta": 0.49
             },
             {
@@ -4794,7 +4354,7 @@
               "lastPrice": 4.4,
               "volume": 3042,
               "openInterest": 2219,
-              "iv": 36.0,
+              "iv": 40.0,
               "delta": 0.47
             },
             {
@@ -4805,7 +4365,7 @@
               "lastPrice": 3.34,
               "volume": 989,
               "openInterest": 272,
-              "iv": 36.0,
+              "iv": 40.0,
               "delta": 0.46
             },
             {
@@ -4816,7 +4376,7 @@
               "lastPrice": 2.4,
               "volume": 2413,
               "openInterest": 612,
-              "iv": 36.0,
+              "iv": 40.0,
               "delta": 0.44
             },
             {
@@ -4827,7 +4387,7 @@
               "lastPrice": 2.17,
               "volume": 1036,
               "openInterest": 273,
-              "iv": 36.0,
+              "iv": 40.0,
               "delta": 0.42
             },
             {
@@ -4838,7 +4398,7 @@
               "lastPrice": 1.64,
               "volume": 1941,
               "openInterest": 719,
-              "iv": 36.0,
+              "iv": 40.0,
               "delta": 0.41
             },
             {
@@ -4849,7 +4409,7 @@
               "lastPrice": 1.19,
               "volume": 444,
               "openInterest": 143,
-              "iv": 36.0,
+              "iv": 40.0,
               "delta": 0.39
             },
             {
@@ -4860,7 +4420,7 @@
               "lastPrice": 0.96,
               "volume": 992,
               "openInterest": 389,
-              "iv": 36.0,
+              "iv": 40.0,
               "delta": 0.37
             },
             {
@@ -4871,7 +4431,7 @@
               "lastPrice": 0.65,
               "volume": 341,
               "openInterest": 207,
-              "iv": 36.0,
+              "iv": 41.0,
               "delta": 0.36
             },
             {
@@ -4882,7 +4442,7 @@
               "lastPrice": 0.48,
               "volume": 3966,
               "openInterest": 3801,
-              "iv": 38.0,
+              "iv": 43.0,
               "delta": 0.34
             },
             {
@@ -4893,7 +4453,7 @@
               "lastPrice": 0.39,
               "volume": 182,
               "openInterest": 38,
-              "iv": 38.0,
+              "iv": 42.0,
               "delta": 0.32
             },
             {
@@ -4904,7 +4464,7 @@
               "lastPrice": 0.26,
               "volume": 1096,
               "openInterest": 242,
-              "iv": 37.0,
+              "iv": 42.0,
               "delta": 0.31
             },
             {
@@ -4915,7 +4475,7 @@
               "lastPrice": 0.25,
               "volume": 200,
               "openInterest": 165,
-              "iv": 38.0,
+              "iv": 43.0,
               "delta": 0.29
             },
             {
@@ -4926,7 +4486,7 @@
               "lastPrice": 0.16,
               "volume": 982,
               "openInterest": 620,
-              "iv": 39.0,
+              "iv": 43.0,
               "delta": 0.27
             },
             {
@@ -4937,7 +4497,7 @@
               "lastPrice": 0.13,
               "volume": 118,
               "openInterest": 43,
-              "iv": 40.0,
+              "iv": 44.0,
               "delta": 0.26
             },
             {
@@ -4948,7 +4508,7 @@
               "lastPrice": 0.13,
               "volume": 148,
               "openInterest": 81,
-              "iv": 41.0,
+              "iv": 45.0,
               "delta": 0.24
             },
             {
@@ -4959,7 +4519,7 @@
               "lastPrice": 0.08,
               "volume": 64,
               "openInterest": 39,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": 0.22
             },
             {
@@ -4970,7 +4530,7 @@
               "lastPrice": 0.05,
               "volume": 109,
               "openInterest": 675,
-              "iv": 44.0,
+              "iv": 49.0,
               "delta": 0.21
             },
             {
@@ -4981,7 +4541,7 @@
               "lastPrice": 0.03,
               "volume": 18,
               "openInterest": 25,
-              "iv": 44.0,
+              "iv": 50.0,
               "delta": 0.19
             },
             {
@@ -4992,7 +4552,7 @@
               "lastPrice": 0.05,
               "volume": 41,
               "openInterest": 177,
-              "iv": 46.0,
+              "iv": 51.0,
               "delta": 0.17
             },
             {
@@ -5003,7 +4563,7 @@
               "lastPrice": 0.03,
               "volume": 20,
               "openInterest": 305,
-              "iv": 47.0,
+              "iv": 52.0,
               "delta": 0.14
             },
             {
@@ -5014,7 +4574,7 @@
               "lastPrice": 0.03,
               "volume": 1025,
               "openInterest": 44,
-              "iv": 51.0,
+              "iv": 54.0,
               "delta": 0.11
             },
             {
@@ -5025,7 +4585,7 @@
               "lastPrice": 0.04,
               "volume": 4,
               "openInterest": 177,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": 0.07
             },
             {
@@ -5036,7 +4596,7 @@
               "lastPrice": 0.01,
               "volume": 4,
               "openInterest": 43,
-              "iv": 56.0,
+              "iv": 63.0,
               "delta": 0.05
             },
             {
@@ -5047,7 +4607,7 @@
               "lastPrice": 0.02,
               "volume": 1,
               "openInterest": 50,
-              "iv": 55.0,
+              "iv": 61.0,
               "delta": 0.05
             },
             {
@@ -5058,7 +4618,7 @@
               "lastPrice": 0.04,
               "volume": 2,
               "openInterest": 20,
-              "iv": 59.0,
+              "iv": 66.0,
               "delta": 0.05
             },
             {
@@ -5069,7 +4629,7 @@
               "lastPrice": 0.03,
               "volume": 108,
               "openInterest": 118,
-              "iv": 61.0,
+              "iv": 68.0,
               "delta": 0.05
             },
             {
@@ -5080,7 +4640,7 @@
               "lastPrice": 0.01,
               "volume": 3,
               "openInterest": 9,
-              "iv": 83.0,
+              "iv": 93.0,
               "delta": 0.05
             },
             {
@@ -5091,7 +4651,7 @@
               "lastPrice": 0.02,
               "volume": 20,
               "openInterest": 24,
-              "iv": 74.0,
+              "iv": 82.0,
               "delta": 0.05
             }
           ]
@@ -5130,7 +4690,7 @@
               "lastPrice": 0.09,
               "volume": 24,
               "openInterest": 172,
-              "iv": 88.0,
+              "iv": 95.0,
               "delta": -0.05
             },
             {
@@ -5141,7 +4701,7 @@
               "lastPrice": 0.55,
               "volume": 1,
               "openInterest": 0,
-              "iv": 112.0,
+              "iv": 120.0,
               "delta": -0.05
             },
             {
@@ -5152,7 +4712,7 @@
               "lastPrice": 0.1,
               "volume": 19,
               "openInterest": 29,
-              "iv": 89.0,
+              "iv": 95.0,
               "delta": -0.05
             },
             {
@@ -5163,7 +4723,7 @@
               "lastPrice": 0.1,
               "volume": 6,
               "openInterest": 4,
-              "iv": 88.0,
+              "iv": 94.0,
               "delta": -0.05
             },
             {
@@ -5174,7 +4734,7 @@
               "lastPrice": 0.12,
               "volume": 105,
               "openInterest": 305,
-              "iv": 91.0,
+              "iv": 98.0,
               "delta": -0.05
             },
             {
@@ -5185,7 +4745,7 @@
               "lastPrice": 0.13,
               "volume": 57,
               "openInterest": 4,
-              "iv": 89.0,
+              "iv": 95.0,
               "delta": -0.05
             },
             {
@@ -5196,7 +4756,7 @@
               "lastPrice": 0.23,
               "volume": 20,
               "openInterest": 407,
-              "iv": 86.0,
+              "iv": 91.0,
               "delta": -0.05
             },
             {
@@ -5207,7 +4767,7 @@
               "lastPrice": 0.2,
               "volume": 11,
               "openInterest": 4,
-              "iv": 95.0,
+              "iv": 102.0,
               "delta": -0.05
             },
             {
@@ -5218,7 +4778,7 @@
               "lastPrice": 0.2,
               "volume": 20,
               "openInterest": 255,
-              "iv": 97.0,
+              "iv": 104.0,
               "delta": -0.07
             },
             {
@@ -5229,7 +4789,7 @@
               "lastPrice": 0.28,
               "volume": 2,
               "openInterest": 0,
-              "iv": 93.0,
+              "iv": 100.0,
               "delta": -0.09
             },
             {
@@ -5240,7 +4800,7 @@
               "lastPrice": 0.3,
               "volume": 599,
               "openInterest": 81,
-              "iv": 83.0,
+              "iv": 88.0,
               "delta": -0.11
             },
             {
@@ -5251,7 +4811,7 @@
               "lastPrice": 0.36,
               "volume": 12,
               "openInterest": 4,
-              "iv": 88.0,
+              "iv": 94.0,
               "delta": -0.14
             },
             {
@@ -5262,7 +4822,7 @@
               "lastPrice": 0.42,
               "volume": 16,
               "openInterest": 30,
-              "iv": 89.0,
+              "iv": 95.0,
               "delta": -0.16
             },
             {
@@ -5273,7 +4833,7 @@
               "lastPrice": 0.56,
               "volume": 22,
               "openInterest": 0,
-              "iv": 90.0,
+              "iv": 97.0,
               "delta": -0.18
             },
             {
@@ -5284,7 +4844,7 @@
               "lastPrice": 0.53,
               "volume": 189,
               "openInterest": 608,
-              "iv": 86.0,
+              "iv": 92.0,
               "delta": -0.2
             },
             {
@@ -5295,7 +4855,7 @@
               "lastPrice": 0.85,
               "volume": 79,
               "openInterest": 97,
-              "iv": 87.0,
+              "iv": 93.0,
               "delta": -0.25
             },
             {
@@ -5306,7 +4866,7 @@
               "lastPrice": 0.85,
               "volume": 106,
               "openInterest": 155,
-              "iv": 79.0,
+              "iv": 84.0,
               "delta": -0.29
             },
             {
@@ -5317,7 +4877,7 @@
               "lastPrice": 1.08,
               "volume": 478,
               "openInterest": 367,
-              "iv": 78.0,
+              "iv": 83.0,
               "delta": -0.33
             },
             {
@@ -5328,7 +4888,7 @@
               "lastPrice": 1.55,
               "volume": 110,
               "openInterest": 123,
-              "iv": 82.0,
+              "iv": 87.0,
               "delta": -0.38
             },
             {
@@ -5339,7 +4899,7 @@
               "lastPrice": 1.73,
               "volume": 410,
               "openInterest": 354,
-              "iv": 80.0,
+              "iv": 86.0,
               "delta": -0.42
             },
             {
@@ -5350,7 +4910,7 @@
               "lastPrice": 2.17,
               "volume": 542,
               "openInterest": 65,
-              "iv": 79.0,
+              "iv": 84.0,
               "delta": -0.47
             },
             {
@@ -5361,7 +4921,7 @@
               "lastPrice": 3.5,
               "volume": 98,
               "openInterest": 58,
-              "iv": 88.0,
+              "iv": 94.0,
               "delta": -0.51
             },
             {
@@ -5372,7 +4932,7 @@
               "lastPrice": 3.5,
               "volume": 23,
               "openInterest": 91,
-              "iv": 67.0,
+              "iv": 71.0,
               "delta": -0.56
             },
             {
@@ -5383,7 +4943,7 @@
               "lastPrice": 4.22,
               "volume": 18,
               "openInterest": 67,
-              "iv": 80.0,
+              "iv": 85.0,
               "delta": -0.6
             },
             {
@@ -5394,7 +4954,7 @@
               "lastPrice": 4.43,
               "volume": 56,
               "openInterest": 390,
-              "iv": 72.0,
+              "iv": 77.0,
               "delta": -0.64
             },
             {
@@ -5405,7 +4965,7 @@
               "lastPrice": 5.25,
               "volume": 1,
               "openInterest": 54,
-              "iv": 94.0,
+              "iv": 101.0,
               "delta": -0.69
             },
             {
@@ -5416,7 +4976,7 @@
               "lastPrice": 6.05,
               "volume": 2,
               "openInterest": 380,
-              "iv": 82.0,
+              "iv": 88.0,
               "delta": -0.73
             },
             {
@@ -5427,7 +4987,7 @@
               "lastPrice": 7.9,
               "volume": 7,
               "openInterest": 145,
-              "iv": 87.0,
+              "iv": 93.0,
               "delta": -0.78
             },
             {
@@ -5438,7 +4998,7 @@
               "lastPrice": 9.0,
               "volume": 1,
               "openInterest": 37,
-              "iv": 90.0,
+              "iv": 96.0,
               "delta": -0.82
             },
             {
@@ -5449,7 +5009,7 @@
               "lastPrice": 9.79,
               "volume": 5,
               "openInterest": 126,
-              "iv": 97.0,
+              "iv": 104.0,
               "delta": -0.86
             },
             {
@@ -5460,7 +5020,7 @@
               "lastPrice": 9.13,
               "volume": 2,
               "openInterest": 109,
-              "iv": 100.0,
+              "iv": 107.0,
               "delta": -0.91
             },
             {
@@ -5471,7 +5031,7 @@
               "lastPrice": 12.74,
               "volume": 1,
               "openInterest": 27,
-              "iv": 92.0,
+              "iv": 98.0,
               "delta": -0.95
             },
             {
@@ -5482,7 +5042,7 @@
               "lastPrice": 9.19,
               "volume": 1,
               "openInterest": 42,
-              "iv": 100.0,
+              "iv": 107.0,
               "delta": -0.95
             },
             {
@@ -5493,7 +5053,7 @@
               "lastPrice": 15.08,
               "volume": 1,
               "openInterest": 48,
-              "iv": 106.0,
+              "iv": 113.0,
               "delta": -0.95
             },
             {
@@ -5504,7 +5064,7 @@
               "lastPrice": 12.75,
               "volume": 2,
               "openInterest": 47,
-              "iv": 108.0,
+              "iv": 116.0,
               "delta": -0.95
             }
           ],
@@ -5517,7 +5077,7 @@
               "lastPrice": 13.35,
               "volume": 4,
               "openInterest": 6,
-              "iv": 212.0,
+              "iv": 227.0,
               "delta": 0.95
             },
             {
@@ -5528,7 +5088,7 @@
               "lastPrice": 14.52,
               "volume": 10,
               "openInterest": 54,
-              "iv": 200.0,
+              "iv": 214.0,
               "delta": 0.95
             },
             {
@@ -5539,7 +5099,7 @@
               "lastPrice": 8.7,
               "volume": 7,
               "openInterest": 23,
-              "iv": 193.0,
+              "iv": 207.0,
               "delta": 0.95
             },
             {
@@ -5550,7 +5110,7 @@
               "lastPrice": 9.79,
               "volume": 1,
               "openInterest": 183,
-              "iv": 158.0,
+              "iv": 169.0,
               "delta": 0.95
             },
             {
@@ -5561,7 +5121,7 @@
               "lastPrice": 9.6,
               "volume": 1,
               "openInterest": 0,
-              "iv": 162.0,
+              "iv": 173.0,
               "delta": 0.95
             },
             {
@@ -5572,7 +5132,7 @@
               "lastPrice": 8.67,
               "volume": 26,
               "openInterest": 64,
-              "iv": 166.0,
+              "iv": 177.0,
               "delta": 0.93
             },
             {
@@ -5583,7 +5143,7 @@
               "lastPrice": 8.27,
               "volume": 26,
               "openInterest": 28,
-              "iv": 146.0,
+              "iv": 157.0,
               "delta": 0.91
             },
             {
@@ -5594,7 +5154,7 @@
               "lastPrice": 8.05,
               "volume": 12,
               "openInterest": 42,
-              "iv": 143.0,
+              "iv": 153.0,
               "delta": 0.89
             },
             {
@@ -5605,7 +5165,7 @@
               "lastPrice": 7.4,
               "volume": 4,
               "openInterest": 0,
-              "iv": 144.0,
+              "iv": 154.0,
               "delta": 0.86
             },
             {
@@ -5616,7 +5176,7 @@
               "lastPrice": 7.0,
               "volume": 10,
               "openInterest": 85,
-              "iv": 68.0,
+              "iv": 73.0,
               "delta": 0.84
             },
             {
@@ -5627,7 +5187,7 @@
               "lastPrice": 6.57,
               "volume": 17,
               "openInterest": 66,
-              "iv": 69.0,
+              "iv": 74.0,
               "delta": 0.82
             },
             {
@@ -5638,7 +5198,7 @@
               "lastPrice": 6.75,
               "volume": 19,
               "openInterest": 87,
-              "iv": 65.0,
+              "iv": 69.0,
               "delta": 0.8
             },
             {
@@ -5649,7 +5209,7 @@
               "lastPrice": 5.45,
               "volume": 10,
               "openInterest": 180,
-              "iv": 88.0,
+              "iv": 93.0,
               "delta": 0.75
             },
             {
@@ -5660,7 +5220,7 @@
               "lastPrice": 5.2,
               "volume": 62,
               "openInterest": 159,
-              "iv": 71.0,
+              "iv": 76.0,
               "delta": 0.71
             },
             {
@@ -5671,7 +5231,7 @@
               "lastPrice": 4.55,
               "volume": 44,
               "openInterest": 60,
-              "iv": 57.0,
+              "iv": 61.0,
               "delta": 0.67
             },
             {
@@ -5682,7 +5242,7 @@
               "lastPrice": 4.15,
               "volume": 242,
               "openInterest": 95,
-              "iv": 69.0,
+              "iv": 74.0,
               "delta": 0.62
             },
             {
@@ -5693,7 +5253,7 @@
               "lastPrice": 3.55,
               "volume": 355,
               "openInterest": 416,
-              "iv": 71.0,
+              "iv": 75.0,
               "delta": 0.58
             },
             {
@@ -5704,7 +5264,7 @@
               "lastPrice": 2.97,
               "volume": 744,
               "openInterest": 359,
-              "iv": 72.0,
+              "iv": 77.0,
               "delta": 0.53
             },
             {
@@ -5715,7 +5275,7 @@
               "lastPrice": 2.28,
               "volume": 778,
               "openInterest": 237,
-              "iv": 71.0,
+              "iv": 76.0,
               "delta": 0.49
             },
             {
@@ -5726,7 +5286,7 @@
               "lastPrice": 2.03,
               "volume": 326,
               "openInterest": 361,
-              "iv": 75.0,
+              "iv": 80.0,
               "delta": 0.44
             },
             {
@@ -5737,7 +5297,7 @@
               "lastPrice": 1.55,
               "volume": 273,
               "openInterest": 1236,
-              "iv": 78.0,
+              "iv": 83.0,
               "delta": 0.4
             },
             {
@@ -5748,7 +5308,7 @@
               "lastPrice": 1.29,
               "volume": 745,
               "openInterest": 750,
-              "iv": 74.0,
+              "iv": 79.0,
               "delta": 0.36
             },
             {
@@ -5759,7 +5319,7 @@
               "lastPrice": 1.0,
               "volume": 786,
               "openInterest": 352,
-              "iv": 72.0,
+              "iv": 77.0,
               "delta": 0.31
             },
             {
@@ -5770,7 +5330,7 @@
               "lastPrice": 0.75,
               "volume": 234,
               "openInterest": 411,
-              "iv": 74.0,
+              "iv": 79.0,
               "delta": 0.27
             },
             {
@@ -5781,7 +5341,7 @@
               "lastPrice": 0.61,
               "volume": 222,
               "openInterest": 774,
-              "iv": 72.0,
+              "iv": 77.0,
               "delta": 0.22
             },
             {
@@ -5792,7 +5352,7 @@
               "lastPrice": 0.41,
               "volume": 224,
               "openInterest": 215,
-              "iv": 71.0,
+              "iv": 76.0,
               "delta": 0.18
             },
             {
@@ -5803,7 +5363,7 @@
               "lastPrice": 0.31,
               "volume": 822,
               "openInterest": 1853,
-              "iv": 71.0,
+              "iv": 76.0,
               "delta": 0.14
             },
             {
@@ -5814,7 +5374,7 @@
               "lastPrice": 0.25,
               "volume": 298,
               "openInterest": 1626,
-              "iv": 75.0,
+              "iv": 80.0,
               "delta": 0.09
             },
             {
@@ -5825,7 +5385,7 @@
               "lastPrice": 0.17,
               "volume": 68,
               "openInterest": 236,
-              "iv": 70.0,
+              "iv": 75.0,
               "delta": 0.05
             },
             {
@@ -5836,7 +5396,7 @@
               "lastPrice": 0.13,
               "volume": 37,
               "openInterest": 251,
-              "iv": 73.0,
+              "iv": 79.0,
               "delta": 0.05
             },
             {
@@ -5847,7 +5407,7 @@
               "lastPrice": 0.16,
               "volume": 19,
               "openInterest": 267,
-              "iv": 75.0,
+              "iv": 80.0,
               "delta": 0.05
             },
             {
@@ -5858,7 +5418,7 @@
               "lastPrice": 0.09,
               "volume": 133,
               "openInterest": 1143,
-              "iv": 77.0,
+              "iv": 82.0,
               "delta": 0.05
             }
           ]
@@ -5897,7 +5457,7 @@
               "lastPrice": 0.04,
               "volume": 33,
               "openInterest": 101,
-              "iv": 87.0,
+              "iv": 93.0,
               "delta": -0.05
             },
             {
@@ -5908,7 +5468,7 @@
               "lastPrice": 0.05,
               "volume": 269,
               "openInterest": 767,
-              "iv": 83.0,
+              "iv": 88.0,
               "delta": -0.05
             },
             {
@@ -5919,7 +5479,7 @@
               "lastPrice": 0.08,
               "volume": 77,
               "openInterest": 279,
-              "iv": 86.0,
+              "iv": 91.0,
               "delta": -0.05
             },
             {
@@ -5930,7 +5490,7 @@
               "lastPrice": 0.08,
               "volume": 136,
               "openInterest": 215,
-              "iv": 81.0,
+              "iv": 86.0,
               "delta": -0.05
             },
             {
@@ -5941,7 +5501,7 @@
               "lastPrice": 0.1,
               "volume": 223,
               "openInterest": 802,
-              "iv": 78.0,
+              "iv": 83.0,
               "delta": -0.05
             },
             {
@@ -5952,7 +5512,7 @@
               "lastPrice": 0.14,
               "volume": 176,
               "openInterest": 941,
-              "iv": 74.0,
+              "iv": 79.0,
               "delta": -0.09
             },
             {
@@ -5963,7 +5523,7 @@
               "lastPrice": 0.18,
               "volume": 1239,
               "openInterest": 921,
-              "iv": 74.0,
+              "iv": 79.0,
               "delta": -0.13
             },
             {
@@ -5974,7 +5534,7 @@
               "lastPrice": 0.29,
               "volume": 3554,
               "openInterest": 233,
-              "iv": 72.0,
+              "iv": 77.0,
               "delta": -0.18
             },
             {
@@ -5985,7 +5545,7 @@
               "lastPrice": 0.37,
               "volume": 2337,
               "openInterest": 878,
-              "iv": 72.0,
+              "iv": 77.0,
               "delta": -0.22
             },
             {
@@ -5996,7 +5556,7 @@
               "lastPrice": 0.54,
               "volume": 7199,
               "openInterest": 680,
-              "iv": 70.0,
+              "iv": 75.0,
               "delta": -0.26
             },
             {
@@ -6007,7 +5567,7 @@
               "lastPrice": 0.64,
               "volume": 571,
               "openInterest": 1607,
-              "iv": 69.0,
+              "iv": 74.0,
               "delta": -0.3
             },
             {
@@ -6018,7 +5578,7 @@
               "lastPrice": 0.94,
               "volume": 8779,
               "openInterest": 3693,
-              "iv": 71.0,
+              "iv": 76.0,
               "delta": -0.35
             },
             {
@@ -6029,7 +5589,7 @@
               "lastPrice": 1.26,
               "volume": 577,
               "openInterest": 418,
-              "iv": 68.0,
+              "iv": 73.0,
               "delta": -0.39
             },
             {
@@ -6040,7 +5600,7 @@
               "lastPrice": 1.44,
               "volume": 5586,
               "openInterest": 367,
-              "iv": 67.0,
+              "iv": 71.0,
               "delta": -0.43
             },
             {
@@ -6051,7 +5611,7 @@
               "lastPrice": 1.98,
               "volume": 1441,
               "openInterest": 164,
-              "iv": 67.0,
+              "iv": 72.0,
               "delta": -0.47
             },
             {
@@ -6062,7 +5622,7 @@
               "lastPrice": 2.42,
               "volume": 70,
               "openInterest": 145,
-              "iv": 65.0,
+              "iv": 69.0,
               "delta": -0.52
             },
             {
@@ -6073,7 +5633,7 @@
               "lastPrice": 3.2,
               "volume": 250,
               "openInterest": 358,
-              "iv": 66.0,
+              "iv": 70.0,
               "delta": -0.56
             },
             {
@@ -6084,7 +5644,7 @@
               "lastPrice": 3.82,
               "volume": 74,
               "openInterest": 31,
-              "iv": 67.0,
+              "iv": 71.0,
               "delta": -0.6
             },
             {
@@ -6095,7 +5655,7 @@
               "lastPrice": 4.52,
               "volume": 139,
               "openInterest": 88,
-              "iv": 66.0,
+              "iv": 71.0,
               "delta": -0.65
             },
             {
@@ -6106,7 +5666,7 @@
               "lastPrice": 5.21,
               "volume": 137,
               "openInterest": 95,
-              "iv": 64.0,
+              "iv": 69.0,
               "delta": -0.69
             },
             {
@@ -6117,7 +5677,7 @@
               "lastPrice": 6.65,
               "volume": 6,
               "openInterest": 80,
-              "iv": 72.0,
+              "iv": 77.0,
               "delta": -0.73
             },
             {
@@ -6128,7 +5688,7 @@
               "lastPrice": 6.95,
               "volume": 68,
               "openInterest": 309,
-              "iv": 65.0,
+              "iv": 69.0,
               "delta": -0.77
             },
             {
@@ -6139,7 +5699,7 @@
               "lastPrice": 8.57,
               "volume": 11,
               "openInterest": 67,
-              "iv": 71.0,
+              "iv": 76.0,
               "delta": -0.82
             },
             {
@@ -6150,7 +5710,7 @@
               "lastPrice": 9.5,
               "volume": 7,
               "openInterest": 41,
-              "iv": 78.0,
+              "iv": 83.0,
               "delta": -0.86
             },
             {
@@ -6161,7 +5721,7 @@
               "lastPrice": 10.27,
               "volume": 1,
               "openInterest": 27,
-              "iv": 84.0,
+              "iv": 90.0,
               "delta": -0.9
             },
             {
@@ -6172,7 +5732,7 @@
               "lastPrice": 11.2,
               "volume": 1,
               "openInterest": 35,
-              "iv": 83.0,
+              "iv": 89.0,
               "delta": -0.94
             },
             {
@@ -6183,7 +5743,7 @@
               "lastPrice": 14.28,
               "volume": 1,
               "openInterest": 52,
-              "iv": 87.0,
+              "iv": 93.0,
               "delta": -0.95
             },
             {
@@ -6194,7 +5754,7 @@
               "lastPrice": 13.95,
               "volume": 2,
               "openInterest": 9,
-              "iv": 92.0,
+              "iv": 98.0,
               "delta": -0.95
             },
             {
@@ -6205,7 +5765,7 @@
               "lastPrice": 14.4,
               "volume": 2,
               "openInterest": 23,
-              "iv": 97.0,
+              "iv": 104.0,
               "delta": -0.95
             },
             {
@@ -6216,7 +5776,7 @@
               "lastPrice": 20.83,
               "volume": 5,
               "openInterest": 36,
-              "iv": 98.0,
+              "iv": 104.0,
               "delta": -0.95
             }
           ],
@@ -6229,7 +5789,7 @@
               "lastPrice": 10.62,
               "volume": 1,
               "openInterest": 45,
-              "iv": 167.0,
+              "iv": 178.0,
               "delta": 0.95
             },
             {
@@ -6240,7 +5800,7 @@
               "lastPrice": 13.0,
               "volume": 1,
               "openInterest": 47,
-              "iv": 154.0,
+              "iv": 164.0,
               "delta": 0.95
             },
             {
@@ -6251,7 +5811,7 @@
               "lastPrice": 7.33,
               "volume": 75,
               "openInterest": 78,
-              "iv": 134.0,
+              "iv": 144.0,
               "delta": 0.95
             },
             {
@@ -6262,7 +5822,7 @@
               "lastPrice": 5.9,
               "volume": 20,
               "openInterest": 417,
-              "iv": 115.0,
+              "iv": 123.0,
               "delta": 0.95
             },
             {
@@ -6273,7 +5833,7 @@
               "lastPrice": 10.36,
               "volume": 1,
               "openInterest": 72,
-              "iv": 117.0,
+              "iv": 125.0,
               "delta": 0.95
             },
             {
@@ -6284,7 +5844,7 @@
               "lastPrice": 8.93,
               "volume": 9,
               "openInterest": 52,
-              "iv": 111.0,
+              "iv": 118.0,
               "delta": 0.91
             },
             {
@@ -6295,7 +5855,7 @@
               "lastPrice": 8.67,
               "volume": 118,
               "openInterest": 154,
-              "iv": 79.0,
+              "iv": 85.0,
               "delta": 0.87
             },
             {
@@ -6306,7 +5866,7 @@
               "lastPrice": 7.67,
               "volume": 63,
               "openInterest": 200,
-              "iv": 73.0,
+              "iv": 79.0,
               "delta": 0.82
             },
             {
@@ -6317,7 +5877,7 @@
               "lastPrice": 7.0,
               "volume": 107,
               "openInterest": 325,
-              "iv": 70.0,
+              "iv": 75.0,
               "delta": 0.78
             },
             {
@@ -6328,7 +5888,7 @@
               "lastPrice": 6.0,
               "volume": 325,
               "openInterest": 800,
-              "iv": 70.0,
+              "iv": 75.0,
               "delta": 0.74
             },
             {
@@ -6339,7 +5899,7 @@
               "lastPrice": 5.2,
               "volume": 295,
               "openInterest": 73,
-              "iv": 70.0,
+              "iv": 75.0,
               "delta": 0.7
             },
             {
@@ -6350,7 +5910,7 @@
               "lastPrice": 4.6,
               "volume": 6966,
               "openInterest": 848,
-              "iv": 69.0,
+              "iv": 73.0,
               "delta": 0.65
             },
             {
@@ -6361,7 +5921,7 @@
               "lastPrice": 3.88,
               "volume": 633,
               "openInterest": 457,
-              "iv": 68.0,
+              "iv": 73.0,
               "delta": 0.61
             },
             {
@@ -6372,7 +5932,7 @@
               "lastPrice": 3.13,
               "volume": 1818,
               "openInterest": 569,
-              "iv": 63.0,
+              "iv": 68.0,
               "delta": 0.57
             },
             {
@@ -6383,7 +5943,7 @@
               "lastPrice": 2.68,
               "volume": 2928,
               "openInterest": 552,
-              "iv": 64.0,
+              "iv": 68.0,
               "delta": 0.53
             },
             {
@@ -6394,7 +5954,7 @@
               "lastPrice": 2.25,
               "volume": 1038,
               "openInterest": 287,
-              "iv": 68.0,
+              "iv": 72.0,
               "delta": 0.48
             },
             {
@@ -6405,7 +5965,7 @@
               "lastPrice": 1.67,
               "volume": 7642,
               "openInterest": 1544,
-              "iv": 68.0,
+              "iv": 73.0,
               "delta": 0.44
             },
             {
@@ -6416,7 +5976,7 @@
               "lastPrice": 1.26,
               "volume": 1409,
               "openInterest": 329,
-              "iv": 66.0,
+              "iv": 71.0,
               "delta": 0.4
             },
             {
@@ -6427,7 +5987,7 @@
               "lastPrice": 0.99,
               "volume": 3762,
               "openInterest": 1469,
-              "iv": 66.0,
+              "iv": 71.0,
               "delta": 0.35
             },
             {
@@ -6438,7 +5998,7 @@
               "lastPrice": 0.87,
               "volume": 728,
               "openInterest": 971,
-              "iv": 67.0,
+              "iv": 71.0,
               "delta": 0.31
             },
             {
@@ -6449,7 +6009,7 @@
               "lastPrice": 0.58,
               "volume": 971,
               "openInterest": 609,
-              "iv": 67.0,
+              "iv": 72.0,
               "delta": 0.27
             },
             {
@@ -6460,7 +6020,7 @@
               "lastPrice": 0.45,
               "volume": 2907,
               "openInterest": 6450,
-              "iv": 67.0,
+              "iv": 71.0,
               "delta": 0.23
             },
             {
@@ -6471,7 +6031,7 @@
               "lastPrice": 0.35,
               "volume": 485,
               "openInterest": 449,
-              "iv": 67.0,
+              "iv": 71.0,
               "delta": 0.18
             },
             {
@@ -6482,7 +6042,7 @@
               "lastPrice": 0.28,
               "volume": 539,
               "openInterest": 1534,
-              "iv": 65.0,
+              "iv": 70.0,
               "delta": 0.14
             },
             {
@@ -6493,7 +6053,7 @@
               "lastPrice": 0.18,
               "volume": 303,
               "openInterest": 415,
-              "iv": 68.0,
+              "iv": 73.0,
               "delta": 0.1
             },
             {
@@ -6504,7 +6064,7 @@
               "lastPrice": 0.14,
               "volume": 61,
               "openInterest": 192,
-              "iv": 67.0,
+              "iv": 72.0,
               "delta": 0.06
             },
             {
@@ -6515,7 +6075,7 @@
               "lastPrice": 0.11,
               "volume": 1392,
               "openInterest": 2161,
-              "iv": 67.0,
+              "iv": 72.0,
               "delta": 0.05
             },
             {
@@ -6526,7 +6086,7 @@
               "lastPrice": 0.09,
               "volume": 11,
               "openInterest": 154,
-              "iv": 66.0,
+              "iv": 71.0,
               "delta": 0.05
             },
             {
@@ -6537,7 +6097,7 @@
               "lastPrice": 0.06,
               "volume": 116,
               "openInterest": 467,
-              "iv": 66.0,
+              "iv": 70.0,
               "delta": 0.05
             },
             {
@@ -6548,7 +6108,7 @@
               "lastPrice": 0.05,
               "volume": 1,
               "openInterest": 132,
-              "iv": 72.0,
+              "iv": 77.0,
               "delta": 0.05
             }
           ]
@@ -6587,7 +6147,7 @@
               "lastPrice": 0.02,
               "volume": 1,
               "openInterest": 546,
-              "iv": 98.0,
+              "iv": 106.0,
               "delta": -0.05
             },
             {
@@ -6598,7 +6158,7 @@
               "lastPrice": 0.03,
               "volume": 2,
               "openInterest": 20,
-              "iv": 90.0,
+              "iv": 96.0,
               "delta": -0.05
             },
             {
@@ -6609,7 +6169,7 @@
               "lastPrice": 0.01,
               "volume": 13,
               "openInterest": 95,
-              "iv": 75.0,
+              "iv": 80.0,
               "delta": -0.15
             },
             {
@@ -6620,7 +6180,7 @@
               "lastPrice": 0.01,
               "volume": 80,
               "openInterest": 1062,
-              "iv": 49.0,
+              "iv": 52.0,
               "delta": -0.26
             },
             {
@@ -6631,7 +6191,7 @@
               "lastPrice": 0.04,
               "volume": 521,
               "openInterest": 1421,
-              "iv": 36.0,
+              "iv": 39.0,
               "delta": -0.37
             },
             {
@@ -6642,7 +6202,7 @@
               "lastPrice": 0.18,
               "volume": 670,
               "openInterest": 1592,
-              "iv": 34.0,
+              "iv": 36.0,
               "delta": -0.48
             },
             {
@@ -6653,7 +6213,7 @@
               "lastPrice": 0.49,
               "volume": 612,
               "openInterest": 626,
-              "iv": 37.0,
+              "iv": 40.0,
               "delta": -0.58
             },
             {
@@ -6664,7 +6224,7 @@
               "lastPrice": 0.85,
               "volume": 28,
               "openInterest": 174,
-              "iv": 55.0,
+              "iv": 58.0,
               "delta": -0.69
             },
             {
@@ -6675,7 +6235,7 @@
               "lastPrice": 1.55,
               "volume": 6,
               "openInterest": 74,
-              "iv": 73.0,
+              "iv": 78.0,
               "delta": -0.8
             },
             {
@@ -6686,7 +6246,7 @@
               "lastPrice": 2.03,
               "volume": 1,
               "openInterest": 0,
-              "iv": 91.0,
+              "iv": 97.0,
               "delta": -0.91
             },
             {
@@ -6697,7 +6257,7 @@
               "lastPrice": 2.38,
               "volume": 3,
               "openInterest": 9,
-              "iv": 113.0,
+              "iv": 121.0,
               "delta": -0.95
             },
             {
@@ -6708,7 +6268,7 @@
               "lastPrice": 3.37,
               "volume": 2,
               "openInterest": 14,
-              "iv": 210.0,
+              "iv": 225.0,
               "delta": -0.95
             }
           ],
@@ -6721,7 +6281,7 @@
               "lastPrice": 2.58,
               "volume": 5,
               "openInterest": 63,
-              "iv": 114.0,
+              "iv": 122.0,
               "delta": 0.95
             },
             {
@@ -6732,7 +6292,7 @@
               "lastPrice": 2.08,
               "volume": 8,
               "openInterest": 54,
-              "iv": 95.0,
+              "iv": 101.0,
               "delta": 0.95
             },
             {
@@ -6743,7 +6303,7 @@
               "lastPrice": 1.68,
               "volume": 10,
               "openInterest": 20,
-              "iv": 64.0,
+              "iv": 69.0,
               "delta": 0.85
             },
             {
@@ -6754,7 +6314,7 @@
               "lastPrice": 1.17,
               "volume": 3,
               "openInterest": 56,
-              "iv": 90.0,
+              "iv": 96.0,
               "delta": 0.74
             },
             {
@@ -6765,7 +6325,7 @@
               "lastPrice": 0.68,
               "volume": 108,
               "openInterest": 434,
-              "iv": 47.0,
+              "iv": 50.0,
               "delta": 0.63
             },
             {
@@ -6776,7 +6336,7 @@
               "lastPrice": 0.25,
               "volume": 825,
               "openInterest": 801,
-              "iv": 35.0,
+              "iv": 38.0,
               "delta": 0.52
             },
             {
@@ -6787,7 +6347,7 @@
               "lastPrice": 0.06,
               "volume": 1948,
               "openInterest": 3643,
-              "iv": 34.0,
+              "iv": 36.0,
               "delta": 0.42
             },
             {
@@ -6798,7 +6358,7 @@
               "lastPrice": 0.02,
               "volume": 1284,
               "openInterest": 4537,
-              "iv": 34.0,
+              "iv": 37.0,
               "delta": 0.31
             },
             {
@@ -6809,7 +6369,7 @@
               "lastPrice": 0.01,
               "volume": 4,
               "openInterest": 1915,
-              "iv": 52.0,
+              "iv": 55.0,
               "delta": 0.2
             },
             {
@@ -6820,7 +6380,7 @@
               "lastPrice": 0.01,
               "volume": 1,
               "openInterest": 652,
-              "iv": 53.0,
+              "iv": 50.0,
               "delta": 0.09
             },
             {
@@ -6831,7 +6391,7 @@
               "lastPrice": 0.04,
               "volume": 33,
               "openInterest": 1416,
-              "iv": 56.0,
+              "iv": 63.0,
               "delta": 0.05
             },
             {
@@ -6842,7 +6402,7 @@
               "lastPrice": 0.01,
               "volume": 1,
               "openInterest": 124,
-              "iv": 66.0,
+              "iv": 69.0,
               "delta": 0.05
             }
           ]
@@ -6881,7 +6441,7 @@
               "lastPrice": 0.01,
               "volume": 2,
               "openInterest": 4,
-              "iv": 107.0,
+              "iv": 114.0,
               "delta": -0.05
             },
             {
@@ -6892,7 +6452,7 @@
               "lastPrice": 0.03,
               "volume": 1,
               "openInterest": 4,
-              "iv": 50.0,
+              "iv": 53.0,
               "delta": -0.06
             },
             {
@@ -6903,7 +6463,7 @@
               "lastPrice": 0.03,
               "volume": 22,
               "openInterest": 44,
-              "iv": 105.0,
+              "iv": 113.0,
               "delta": -0.11
             },
             {
@@ -6914,7 +6474,7 @@
               "lastPrice": 0.02,
               "volume": 23,
               "openInterest": 181,
-              "iv": 46.0,
+              "iv": 49.0,
               "delta": -0.17
             },
             {
@@ -6925,7 +6485,7 @@
               "lastPrice": 0.01,
               "volume": 42,
               "openInterest": 359,
-              "iv": 39.0,
+              "iv": 42.0,
               "delta": -0.22
             },
             {
@@ -6936,7 +6496,7 @@
               "lastPrice": 0.05,
               "volume": 1,
               "openInterest": 27,
-              "iv": 49.0,
+              "iv": 52.0,
               "delta": -0.25
             },
             {
@@ -6947,7 +6507,7 @@
               "lastPrice": 0.02,
               "volume": 91,
               "openInterest": 744,
-              "iv": 39.0,
+              "iv": 42.0,
               "delta": -0.28
             },
             {
@@ -6958,7 +6518,7 @@
               "lastPrice": 0.02,
               "volume": 102,
               "openInterest": 223,
-              "iv": 38.0,
+              "iv": 40.0,
               "delta": -0.3
             },
             {
@@ -6969,7 +6529,7 @@
               "lastPrice": 0.03,
               "volume": 239,
               "openInterest": 1439,
-              "iv": 30.0,
+              "iv": 32.0,
               "delta": -0.33
             },
             {
@@ -6980,7 +6540,7 @@
               "lastPrice": 0.07,
               "volume": 357,
               "openInterest": 195,
-              "iv": 30.0,
+              "iv": 32.0,
               "delta": -0.36
             },
             {
@@ -6991,7 +6551,7 @@
               "lastPrice": 0.1,
               "volume": 365,
               "openInterest": 726,
-              "iv": 29.0,
+              "iv": 31.0,
               "delta": -0.39
             },
             {
@@ -7002,7 +6562,7 @@
               "lastPrice": 0.17,
               "volume": 86,
               "openInterest": 18,
-              "iv": 27.0,
+              "iv": 29.0,
               "delta": -0.41
             },
             {
@@ -7013,7 +6573,7 @@
               "lastPrice": 0.27,
               "volume": 585,
               "openInterest": 3105,
-              "iv": 27.0,
+              "iv": 29.0,
               "delta": -0.44
             },
             {
@@ -7024,7 +6584,7 @@
               "lastPrice": 0.44,
               "volume": 502,
               "openInterest": 1003,
-              "iv": 26.0,
+              "iv": 27.0,
               "delta": -0.47
             },
             {
@@ -7035,7 +6595,7 @@
               "lastPrice": 0.63,
               "volume": 419,
               "openInterest": 1679,
-              "iv": 25.0,
+              "iv": 27.0,
               "delta": -0.49
             },
             {
@@ -7046,7 +6606,7 @@
               "lastPrice": 0.89,
               "volume": 9,
               "openInterest": 46,
-              "iv": 27.0,
+              "iv": 29.0,
               "delta": -0.52
             },
             {
@@ -7057,7 +6617,7 @@
               "lastPrice": 1.19,
               "volume": 145,
               "openInterest": 407,
-              "iv": 29.0,
+              "iv": 31.0,
               "delta": -0.55
             },
             {
@@ -7068,7 +6628,7 @@
               "lastPrice": 1.52,
               "volume": 34,
               "openInterest": 378,
-              "iv": 30.0,
+              "iv": 32.0,
               "delta": -0.58
             },
             {
@@ -7079,7 +6639,7 @@
               "lastPrice": 1.97,
               "volume": 37,
               "openInterest": 250,
-              "iv": 31.0,
+              "iv": 33.0,
               "delta": -0.6
             },
             {
@@ -7090,7 +6650,7 @@
               "lastPrice": 4.83,
               "volume": 1,
               "openInterest": 2,
-              "iv": 58.0,
+              "iv": 63.0,
               "delta": -0.63
             },
             {
@@ -7101,7 +6661,7 @@
               "lastPrice": 3.05,
               "volume": 5,
               "openInterest": 91,
-              "iv": 42.0,
+              "iv": 45.0,
               "delta": -0.66
             },
             {
@@ -7112,7 +6672,7 @@
               "lastPrice": 3.97,
               "volume": 1,
               "openInterest": 2,
-              "iv": 69.0,
+              "iv": 74.0,
               "delta": -0.68
             },
             {
@@ -7123,7 +6683,7 @@
               "lastPrice": 4.31,
               "volume": 1,
               "openInterest": 5,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": -0.71
             },
             {
@@ -7134,7 +6694,7 @@
               "lastPrice": 5.3,
               "volume": 3,
               "openInterest": 0,
-              "iv": 55.0,
+              "iv": 59.0,
               "delta": -0.77
             },
             {
@@ -7145,7 +6705,7 @@
               "lastPrice": 6.39,
               "volume": 1,
               "openInterest": 0,
-              "iv": 63.0,
+              "iv": 67.0,
               "delta": -0.82
             },
             {
@@ -7156,7 +6716,7 @@
               "lastPrice": 6.2,
               "volume": 8,
               "openInterest": 0,
-              "iv": 76.0,
+              "iv": 81.0,
               "delta": -0.87
             },
             {
@@ -7167,7 +6727,7 @@
               "lastPrice": 5.42,
               "volume": 6,
               "openInterest": 0,
-              "iv": 77.0,
+              "iv": 82.0,
               "delta": -0.93
             },
             {
@@ -7178,7 +6738,7 @@
               "lastPrice": 7.34,
               "volume": 4,
               "openInterest": 0,
-              "iv": 97.0,
+              "iv": 104.0,
               "delta": -0.95
             },
             {
@@ -7189,7 +6749,7 @@
               "lastPrice": 10.31,
               "volume": 0,
               "openInterest": 0,
-              "iv": 135.0,
+              "iv": 145.0,
               "delta": -0.95
             }
           ],
@@ -7202,7 +6762,7 @@
               "lastPrice": 8.8,
               "volume": 3,
               "openInterest": 597,
-              "iv": 148.0,
+              "iv": 159.0,
               "delta": 0.95
             },
             {
@@ -7213,7 +6773,7 @@
               "lastPrice": 6.25,
               "volume": 2,
               "openInterest": 503,
-              "iv": 85.0,
+              "iv": 91.0,
               "delta": 0.94
             },
             {
@@ -7224,7 +6784,7 @@
               "lastPrice": 5.3,
               "volume": 30,
               "openInterest": 2,
-              "iv": 84.0,
+              "iv": 90.0,
               "delta": 0.83
             },
             {
@@ -7235,7 +6795,7 @@
               "lastPrice": 2.7,
               "volume": 1,
               "openInterest": 20,
-              "iv": 65.0,
+              "iv": 69.0,
               "delta": 0.75
             },
             {
@@ -7246,7 +6806,7 @@
               "lastPrice": 3.67,
               "volume": 10,
               "openInterest": 0,
-              "iv": 66.0,
+              "iv": 71.0,
               "delta": 0.72
             },
             {
@@ -7257,7 +6817,7 @@
               "lastPrice": 2.0,
               "volume": 10,
               "openInterest": 9,
-              "iv": 54.0,
+              "iv": 58.0,
               "delta": 0.7
             },
             {
@@ -7268,7 +6828,7 @@
               "lastPrice": 3.07,
               "volume": 65,
               "openInterest": 4,
-              "iv": 43.0,
+              "iv": 46.0,
               "delta": 0.67
             },
             {
@@ -7279,7 +6839,7 @@
               "lastPrice": 2.69,
               "volume": 28,
               "openInterest": 1,
-              "iv": 37.0,
+              "iv": 39.0,
               "delta": 0.64
             },
             {
@@ -7290,7 +6850,7 @@
               "lastPrice": 2.13,
               "volume": 131,
               "openInterest": 53,
-              "iv": 44.0,
+              "iv": 47.0,
               "delta": 0.61
             },
             {
@@ -7301,7 +6861,7 @@
               "lastPrice": 1.83,
               "volume": 255,
               "openInterest": 196,
-              "iv": 33.0,
+              "iv": 35.0,
               "delta": 0.59
             },
             {
@@ -7312,7 +6872,7 @@
               "lastPrice": 1.36,
               "volume": 1696,
               "openInterest": 574,
-              "iv": 30.0,
+              "iv": 33.0,
               "delta": 0.56
             },
             {
@@ -7323,7 +6883,7 @@
               "lastPrice": 1.01,
               "volume": 494,
               "openInterest": 191,
-              "iv": 29.0,
+              "iv": 31.0,
               "delta": 0.53
             },
             {
@@ -7334,7 +6894,7 @@
               "lastPrice": 0.75,
               "volume": 4483,
               "openInterest": 13283,
-              "iv": 28.0,
+              "iv": 30.0,
               "delta": 0.51
             },
             {
@@ -7345,7 +6905,7 @@
               "lastPrice": 0.49,
               "volume": 1637,
               "openInterest": 734,
-              "iv": 26.0,
+              "iv": 28.0,
               "delta": 0.48
             },
             {
@@ -7356,7 +6916,7 @@
               "lastPrice": 0.31,
               "volume": 2035,
               "openInterest": 1356,
-              "iv": 26.0,
+              "iv": 28.0,
               "delta": 0.45
             },
             {
@@ -7367,7 +6927,7 @@
               "lastPrice": 0.19,
               "volume": 859,
               "openInterest": 44,
-              "iv": 26.0,
+              "iv": 27.0,
               "delta": 0.42
             },
             {
@@ -7378,7 +6938,7 @@
               "lastPrice": 0.1,
               "volume": 938,
               "openInterest": 611,
-              "iv": 24.0,
+              "iv": 26.0,
               "delta": 0.4
             },
             {
@@ -7389,7 +6949,7 @@
               "lastPrice": 0.07,
               "volume": 217,
               "openInterest": 14,
-              "iv": 25.0,
+              "iv": 27.0,
               "delta": 0.37
             },
             {
@@ -7400,7 +6960,7 @@
               "lastPrice": 0.03,
               "volume": 56,
               "openInterest": 582,
-              "iv": 29.0,
+              "iv": 31.0,
               "delta": 0.34
             },
             {
@@ -7411,7 +6971,7 @@
               "lastPrice": 0.03,
               "volume": 5,
               "openInterest": 34,
-              "iv": 34.0,
+              "iv": 37.0,
               "delta": 0.32
             },
             {
@@ -7422,7 +6982,7 @@
               "lastPrice": 0.01,
               "volume": 14,
               "openInterest": 617,
-              "iv": 25.0,
+              "iv": 27.0,
               "delta": 0.29
             },
             {
@@ -7433,7 +6993,7 @@
               "lastPrice": 0.03,
               "volume": 2,
               "openInterest": 612,
-              "iv": 36.0,
+              "iv": 39.0,
               "delta": 0.23
             },
             {
@@ -7444,7 +7004,7 @@
               "lastPrice": 0.01,
               "volume": 18,
               "openInterest": 1509,
-              "iv": 46.0,
+              "iv": 49.0,
               "delta": 0.18
             },
             {
@@ -7455,7 +7015,7 @@
               "lastPrice": 0.03,
               "volume": 3,
               "openInterest": 746,
-              "iv": 61.0,
+              "iv": 65.0,
               "delta": 0.13
             },
             {
@@ -7466,7 +7026,7 @@
               "lastPrice": 0.03,
               "volume": 2,
               "openInterest": 640,
-              "iv": 51.0,
+              "iv": 55.0,
               "delta": 0.07
             },
             {
@@ -7477,7 +7037,7 @@
               "lastPrice": 0.02,
               "volume": 3,
               "openInterest": 215,
-              "iv": 60.0,
+              "iv": 64.0,
               "delta": 0.05
             },
             {
@@ -7488,7 +7048,7 @@
               "lastPrice": 0.02,
               "volume": 2,
               "openInterest": 20,
-              "iv": 117.0,
+              "iv": 125.0,
               "delta": 0.05
             },
             {
@@ -7499,7 +7059,7 @@
               "lastPrice": 0.03,
               "volume": 1,
               "openInterest": 8,
-              "iv": 108.0,
+              "iv": 115.0,
               "delta": 0.05
             }
           ]
@@ -7538,7 +7098,7 @@
               "lastPrice": 0.11,
               "volume": 0,
               "openInterest": 2,
-              "iv": 145.0,
+              "iv": 162.0,
               "delta": -0.05
             },
             {
@@ -7549,7 +7109,7 @@
               "lastPrice": 0.01,
               "volume": 11,
               "openInterest": 13,
-              "iv": 98.0,
+              "iv": 110.0,
               "delta": -0.05
             },
             {
@@ -7560,7 +7120,7 @@
               "lastPrice": 0.02,
               "volume": 3,
               "openInterest": 9,
-              "iv": 108.0,
+              "iv": 121.0,
               "delta": -0.05
             },
             {
@@ -7571,7 +7131,7 @@
               "lastPrice": 0.04,
               "volume": 6,
               "openInterest": 0,
-              "iv": 78.0,
+              "iv": 87.0,
               "delta": -0.05
             },
             {
@@ -7582,7 +7142,7 @@
               "lastPrice": 0.01,
               "volume": 3,
               "openInterest": 41,
-              "iv": 62.0,
+              "iv": 70.0,
               "delta": -0.1
             },
             {
@@ -7593,7 +7153,7 @@
               "lastPrice": 0.04,
               "volume": 5,
               "openInterest": 0,
-              "iv": 55.0,
+              "iv": 62.0,
               "delta": -0.14
             },
             {
@@ -7604,7 +7164,7 @@
               "lastPrice": 0.1,
               "volume": 38,
               "openInterest": 172,
-              "iv": 52.0,
+              "iv": 58.0,
               "delta": -0.17
             },
             {
@@ -7615,7 +7175,7 @@
               "lastPrice": 0.07,
               "volume": 23,
               "openInterest": 52,
-              "iv": 56.0,
+              "iv": 63.0,
               "delta": -0.19
             },
             {
@@ -7626,7 +7186,7 @@
               "lastPrice": 0.06,
               "volume": 39,
               "openInterest": 0,
-              "iv": 47.0,
+              "iv": 52.0,
               "delta": -0.21
             },
             {
@@ -7648,7 +7208,7 @@
               "lastPrice": 0.07,
               "volume": 53,
               "openInterest": 12,
-              "iv": 50.0,
+              "iv": 56.0,
               "delta": -0.26
             },
             {
@@ -7659,7 +7219,7 @@
               "lastPrice": 0.1,
               "volume": 72,
               "openInterest": 0,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": -0.28
             },
             {
@@ -7670,7 +7230,7 @@
               "lastPrice": 0.13,
               "volume": 78,
               "openInterest": 0,
-              "iv": 43.0,
+              "iv": 48.0,
               "delta": -0.3
             },
             {
@@ -7681,7 +7241,7 @@
               "lastPrice": 0.18,
               "volume": 192,
               "openInterest": 0,
-              "iv": 40.0,
+              "iv": 45.0,
               "delta": -0.32
             },
             {
@@ -7692,7 +7252,7 @@
               "lastPrice": 0.27,
               "volume": 246,
               "openInterest": 99,
-              "iv": 36.0,
+              "iv": 41.0,
               "delta": -0.34
             },
             {
@@ -7703,7 +7263,7 @@
               "lastPrice": 0.35,
               "volume": 482,
               "openInterest": 157,
-              "iv": 36.0,
+              "iv": 41.0,
               "delta": -0.37
             },
             {
@@ -7714,7 +7274,7 @@
               "lastPrice": 0.65,
               "volume": 328,
               "openInterest": 0,
-              "iv": 34.0,
+              "iv": 38.0,
               "delta": -0.39
             },
             {
@@ -7725,7 +7285,7 @@
               "lastPrice": 0.7,
               "volume": 463,
               "openInterest": 75,
-              "iv": 33.0,
+              "iv": 37.0,
               "delta": -0.41
             },
             {
@@ -7736,7 +7296,7 @@
               "lastPrice": 1.3,
               "volume": 183,
               "openInterest": 0,
-              "iv": 32.0,
+              "iv": 36.0,
               "delta": -0.43
             },
             {
@@ -7747,7 +7307,7 @@
               "lastPrice": 1.8,
               "volume": 1834,
               "openInterest": 111,
-              "iv": 32.0,
+              "iv": 36.0,
               "delta": -0.46
             },
             {
@@ -7758,7 +7318,7 @@
               "lastPrice": 2.8,
               "volume": 1001,
               "openInterest": 53,
-              "iv": 30.0,
+              "iv": 33.0,
               "delta": -0.48
             },
             {
@@ -7769,7 +7329,7 @@
               "lastPrice": 4.13,
               "volume": 908,
               "openInterest": 51,
-              "iv": 38.0,
+              "iv": 42.0,
               "delta": -0.5
             },
             {
@@ -7780,7 +7340,7 @@
               "lastPrice": 5.07,
               "volume": 12,
               "openInterest": 0,
-              "iv": 33.0,
+              "iv": 37.0,
               "delta": -0.52
             },
             {
@@ -7791,7 +7351,7 @@
               "lastPrice": 6.65,
               "volume": 28,
               "openInterest": 28,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": -0.55
             },
             {
@@ -7802,7 +7362,7 @@
               "lastPrice": 12.78,
               "volume": 2,
               "openInterest": 4,
-              "iv": 43.0,
+              "iv": 48.0,
               "delta": -0.57
             },
             {
@@ -7813,7 +7373,7 @@
               "lastPrice": 25.49,
               "volume": 3,
               "openInterest": 0,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": -0.59
             },
             {
@@ -7824,7 +7384,7 @@
               "lastPrice": 17.2,
               "volume": 5,
               "openInterest": 12,
-              "iv": 56.0,
+              "iv": 63.0,
               "delta": -0.63
             },
             {
@@ -7835,7 +7395,7 @@
               "lastPrice": 19.91,
               "volume": 1,
               "openInterest": 1,
-              "iv": 61.0,
+              "iv": 68.0,
               "delta": -0.66
             },
             {
@@ -7846,7 +7406,7 @@
               "lastPrice": 20.51,
               "volume": 7,
               "openInterest": 0,
-              "iv": 65.0,
+              "iv": 73.0,
               "delta": -0.68
             },
             {
@@ -7857,7 +7417,7 @@
               "lastPrice": 43.55,
               "volume": 1,
               "openInterest": 0,
-              "iv": 83.0,
+              "iv": 55.0,
               "delta": -0.77
             },
             {
@@ -7868,7 +7428,7 @@
               "lastPrice": 28.56,
               "volume": 0,
               "openInterest": 0,
-              "iv": 67.0,
+              "iv": 75.0,
               "delta": -0.81
             },
             {
@@ -7879,7 +7439,7 @@
               "lastPrice": 33.06,
               "volume": 0,
               "openInterest": 0,
-              "iv": 71.0,
+              "iv": 79.0,
               "delta": -0.86
             }
           ],
@@ -7892,7 +7452,7 @@
               "lastPrice": 23.63,
               "volume": 3,
               "openInterest": 8,
-              "iv": 104.0,
+              "iv": 116.0,
               "delta": 0.86
             },
             {
@@ -7903,7 +7463,7 @@
               "lastPrice": 21.4,
               "volume": 10,
               "openInterest": 0,
-              "iv": 96.0,
+              "iv": 107.0,
               "delta": 0.81
             },
             {
@@ -7914,7 +7474,7 @@
               "lastPrice": 14.63,
               "volume": 1,
               "openInterest": 32,
-              "iv": 83.0,
+              "iv": 92.0,
               "delta": 0.77
             },
             {
@@ -7925,7 +7485,7 @@
               "lastPrice": 24.08,
               "volume": 2,
               "openInterest": 5,
-              "iv": 73.0,
+              "iv": 81.0,
               "delta": 0.72
             },
             {
@@ -7936,7 +7496,7 @@
               "lastPrice": 20.9,
               "volume": 1,
               "openInterest": 0,
-              "iv": 68.0,
+              "iv": 76.0,
               "delta": 0.7
             },
             {
@@ -7947,7 +7507,7 @@
               "lastPrice": 17.15,
               "volume": 7,
               "openInterest": 92,
-              "iv": 47.0,
+              "iv": 53.0,
               "delta": 0.68
             },
             {
@@ -7958,7 +7518,7 @@
               "lastPrice": 17.7,
               "volume": 27,
               "openInterest": 0,
-              "iv": 43.0,
+              "iv": 48.0,
               "delta": 0.66
             },
             {
@@ -7969,7 +7529,7 @@
               "lastPrice": 14.66,
               "volume": 41,
               "openInterest": 0,
-              "iv": 45.0,
+              "iv": 50.0,
               "delta": 0.63
             },
             {
@@ -7980,7 +7540,7 @@
               "lastPrice": 12.35,
               "volume": 62,
               "openInterest": 91,
-              "iv": 48.0,
+              "iv": 54.0,
               "delta": 0.61
             },
             {
@@ -7991,7 +7551,7 @@
               "lastPrice": 10.15,
               "volume": 273,
               "openInterest": 391,
-              "iv": 45.0,
+              "iv": 50.0,
               "delta": 0.59
             },
             {
@@ -8002,7 +7562,7 @@
               "lastPrice": 8.43,
               "volume": 248,
               "openInterest": 138,
-              "iv": 36.0,
+              "iv": 41.0,
               "delta": 0.57
             },
             {
@@ -8013,7 +7573,7 @@
               "lastPrice": 6.65,
               "volume": 482,
               "openInterest": 346,
-              "iv": 33.0,
+              "iv": 37.0,
               "delta": 0.54
             },
             {
@@ -8024,7 +7584,7 @@
               "lastPrice": 4.92,
               "volume": 1898,
               "openInterest": 0,
-              "iv": 32.0,
+              "iv": 35.0,
               "delta": 0.52
             },
             {
@@ -8035,7 +7595,7 @@
               "lastPrice": 3.75,
               "volume": 2766,
               "openInterest": 1317,
-              "iv": 31.0,
+              "iv": 35.0,
               "delta": 0.5
             },
             {
@@ -8046,7 +7606,7 @@
               "lastPrice": 2.35,
               "volume": 2105,
               "openInterest": 201,
-              "iv": 30.0,
+              "iv": 33.0,
               "delta": 0.48
             },
             {
@@ -8057,7 +7617,7 @@
               "lastPrice": 1.8,
               "volume": 2612,
               "openInterest": 0,
-              "iv": 30.0,
+              "iv": 33.0,
               "delta": 0.45
             },
             {
@@ -8068,7 +7628,7 @@
               "lastPrice": 1.22,
               "volume": 379,
               "openInterest": 0,
-              "iv": 33.0,
+              "iv": 37.0,
               "delta": 0.43
             },
             {
@@ -8079,7 +7639,7 @@
               "lastPrice": 0.72,
               "volume": 1144,
               "openInterest": 325,
-              "iv": 30.0,
+              "iv": 34.0,
               "delta": 0.41
             },
             {
@@ -8090,7 +7650,7 @@
               "lastPrice": 0.5,
               "volume": 232,
               "openInterest": 0,
-              "iv": 33.0,
+              "iv": 37.0,
               "delta": 0.39
             },
             {
@@ -8101,7 +7661,7 @@
               "lastPrice": 0.3,
               "volume": 902,
               "openInterest": 0,
-              "iv": 32.0,
+              "iv": 36.0,
               "delta": 0.37
             },
             {
@@ -8112,7 +7672,7 @@
               "lastPrice": 0.21,
               "volume": 206,
               "openInterest": 80,
-              "iv": 36.0,
+              "iv": 41.0,
               "delta": 0.34
             },
             {
@@ -8123,7 +7683,7 @@
               "lastPrice": 0.15,
               "volume": 870,
               "openInterest": 0,
-              "iv": 34.0,
+              "iv": 38.0,
               "delta": 0.32
             },
             {
@@ -8134,7 +7694,7 @@
               "lastPrice": 0.11,
               "volume": 60,
               "openInterest": 34,
-              "iv": 40.0,
+              "iv": 45.0,
               "delta": 0.3
             },
             {
@@ -8145,7 +7705,7 @@
               "lastPrice": 0.08,
               "volume": 21,
               "openInterest": 20,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": 0.28
             },
             {
@@ -8156,7 +7716,7 @@
               "lastPrice": 0.08,
               "volume": 24,
               "openInterest": 0,
-              "iv": 44.0,
+              "iv": 49.0,
               "delta": 0.25
             },
             {
@@ -8178,7 +7738,7 @@
               "lastPrice": 0.06,
               "volume": 3,
               "openInterest": 0,
-              "iv": 42.0,
+              "iv": 47.0,
               "delta": 0.21
             },
             {
@@ -8189,7 +7749,7 @@
               "lastPrice": 0.06,
               "volume": 5,
               "openInterest": 109,
-              "iv": 44.0,
+              "iv": 49.0,
               "delta": 0.19
             },
             {
@@ -8200,7 +7760,7 @@
               "lastPrice": 0.06,
               "volume": 7,
               "openInterest": 17,
-              "iv": 55.0,
+              "iv": 62.0,
               "delta": 0.16
             },
             {
@@ -8211,7 +7771,7 @@
               "lastPrice": 0.04,
               "volume": 60,
               "openInterest": 0,
-              "iv": 51.0,
+              "iv": 52.0,
               "delta": 0.14
             },
             {
@@ -8222,7 +7782,7 @@
               "lastPrice": 0.03,
               "volume": 5,
               "openInterest": 11,
-              "iv": 65.0,
+              "iv": 73.0,
               "delta": 0.12
             },
             {
@@ -8233,7 +7793,7 @@
               "lastPrice": 0.08,
               "volume": 16,
               "openInterest": 112,
-              "iv": 59.0,
+              "iv": 66.0,
               "delta": 0.1
             },
             {
@@ -8244,7 +7804,7 @@
               "lastPrice": 0.02,
               "volume": 11,
               "openInterest": 26,
-              "iv": 54.0,
+              "iv": 60.0,
               "delta": 0.05
             },
             {
@@ -8255,7 +7815,7 @@
               "lastPrice": 0.07,
               "volume": 2,
               "openInterest": 2138,
-              "iv": 62.0,
+              "iv": 69.0,
               "delta": 0.05
             },
             {
@@ -8266,7 +7826,7 @@
               "lastPrice": 0.07,
               "volume": 2,
               "openInterest": 0,
-              "iv": 59.0,
+              "iv": 66.0,
               "delta": 0.05
             },
             {
@@ -8277,7 +7837,7 @@
               "lastPrice": 0.08,
               "volume": 0,
               "openInterest": 0,
-              "iv": 93.0,
+              "iv": 104.0,
               "delta": 0.05
             }
           ]
@@ -8289,14 +7849,14 @@
     {
       "rank": 1,
       "ticker": "SOFI",
-      "name": "SOFI Inc.",
-      "price": 0.0,
+      "name": "SoFi Technologies, Inc.",
+      "price": 12.61,
       "badge": "🏆 BEST OVERALL SWEET SPOT",
       "score": 94.5,
-      "best_strike": 0.0,
-      "recommended_exp": "2026-11-20",
+      "best_strike": 11.5,
+      "recommended_exp": "2026-12-24",
       "dte": 35,
-      "premium_dollar": 0,
+      "premium_dollar": 44,
       "apr": 36.8,
       "discount_pct": 10.0,
       "why_picked": "GAAP Net Income กำไร 4 ไตรมาสติด มี National Bank Charter พรีเมียมสูงคุ้มค่าความเสี่ยงสูงสุดในกลุ่ม FinTech"
